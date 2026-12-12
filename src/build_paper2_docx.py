@@ -493,8 +493,8 @@ def build_document():
 
     add_body_p(
         doc,
-        "with σ_{y} = 52.0 MPa, ε_{0} = 0.25, and six softening indices s ∈ {−0.20 (hardening), 0.00 (EPP), +0.15, +0.30, "
-        "+0.46 (PLA-equivalent), +0.60 (strong softening)}. Finally, five literature-calibrated isotropic EPP polymer/composite "
+        "with σ_{y} = 52.0 MPa, ε_{0} = 0.25, and six softening indices s = −0.20 (hardening), 0.00 (EPP), +0.15, "
+        "+0.30, +0.46 (PLA-equivalent), and +0.60 (strong softening). Finally, five literature-calibrated isotropic EPP polymer/composite "
         "grades (PLA/Carbon [19,20], PLA/Glass [21], neat PP [22], 10 wt% short-CF PP/Carbon [23], and PP/Glass [22]) are "
         "evaluated as a screening-level transferability study. Table 1 reconciles all 212 Abaqus/Standard simulations "
         "executed across the complete study."
