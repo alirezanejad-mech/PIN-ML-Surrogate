@@ -1,0 +1,199 @@
+{
+  "cax4_selfcontact": {
+    "r6sc_Solid_H228_sp30": {
+      "status": "OK",
+      "s": 0.3,
+      "geometry": "Solid_H228",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 19.0831,
+      "PEEQ_evol": 0.5569,
+      "ALLSD_pct": 0.1065,
+      "closure": 1.0086,
+      "jensen_pct": 1.907,
+      "r_i_min_final_mm": null,
+      "r_i_min_stroke_mm": null,
+      "bore_contacted": false
+    },
+    "r6sc_Hollow_Taper_sp30": {
+      "status": "OK",
+      "s": 0.3,
+      "geometry": "Hollow_Taper",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 19.0988,
+      "PEEQ_evol": 0.5737,
+      "ALLSD_pct": 0.437,
+      "closure": 1.0356,
+      "jensen_pct": 2.522,
+      "r_i_min_final_mm": 0.86058,
+      "r_i_min_stroke_mm": 0.82825,
+      "bore_contacted": false
+    },
+    "r6sc_Solid_H228_sp38": {
+      "status": "OK",
+      "s": 0.38,
+      "geometry": "Solid_H228",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 17.8419,
+      "PEEQ_evol": 0.5612,
+      "ALLSD_pct": 0.251,
+      "closure": 1.0037,
+      "jensen_pct": 4.138,
+      "r_i_min_final_mm": null,
+      "r_i_min_stroke_mm": null,
+      "bore_contacted": false
+    },
+    "r6sc_Hollow_Taper_sp38": {
+      "status": "OK",
+      "s": 0.38,
+      "geometry": "Hollow_Taper",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 18.0798,
+      "PEEQ_evol": 0.5954,
+      "ALLSD_pct": 0.4894,
+      "closure": 1.0423,
+      "jensen_pct": 4.43,
+      "r_i_min_final_mm": 0.33722,
+      "r_i_min_stroke_mm": 0.33722,
+      "bore_contacted": false
+    },
+    "r6sc_Solid_H228_sp46": {
+      "status": "OK",
+      "s": 0.46,
+      "geometry": "Solid_H228",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 16.7187,
+      "PEEQ_evol": 0.5752,
+      "ALLSD_pct": 0.3045,
+      "closure": 1.0037,
+      "jensen_pct": 6.027,
+      "r_i_min_final_mm": null,
+      "r_i_min_stroke_mm": null,
+      "bore_contacted": false
+    },
+    "r6sc_Hollow_Taper_sp46": {
+      "status": "OK",
+      "s": 0.46,
+      "geometry": "Hollow_Taper",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 17.0457,
+      "PEEQ_evol": 0.623,
+      "ALLSD_pct": 0.5889,
+      "closure": 1.0463,
+      "jensen_pct": 6.874,
+      "r_i_min_final_mm": 0.0,
+      "r_i_min_stroke_mm": 0.0,
+      "bore_contacted": true
+    },
+    "r6sc_Solid_H228_sp60": {
+      "status": "OK",
+      "s": 0.6,
+      "geometry": "Solid_H228",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 14.7174,
+      "PEEQ_evol": 0.6214,
+      "ALLSD_pct": 0.3408,
+      "closure": 1.0043,
+      "jensen_pct": 11.631,
+      "r_i_min_final_mm": null,
+      "r_i_min_stroke_mm": null,
+      "bore_contacted": false
+    },
+    "r6sc_Hollow_Taper_sp60": {
+      "status": "OK",
+      "s": 0.6,
+      "geometry": "Hollow_Taper",
+      "max_u_mm": 10.2477,
+      "completion": 1.0,
+      "SEA_kJ_kg": 15.2869,
+      "PEEQ_evol": 0.6877,
+      "ALLSD_pct": 1.31,
+      "closure": 1.0419,
+      "jensen_pct": 12.398,
+      "r_i_min_final_mm": 0.0,
+      "r_i_min_stroke_mm": 0.0,
+      "bore_contacted": true
+    }
+  },
+  "stats": {
+    "holdout_pi_widths": {
+      "SEA_kJ_kg": {
+        "mean_half_width_95": 0.9793,
+        "median_half_width_95": 0.9707,
+        "cov_95": 0.95
+      },
+      "CFE": {
+        "mean_half_width_95": 0.0543,
+        "median_half_width_95": 0.0544,
+        "cov_95": 0.95
+      },
+      "P_peak_kN": {
+        "mean_half_width_95": 0.5019,
+        "median_half_width_95": 0.4976,
+        "cov_95": 0.75
+      },
+      "sway_ratio": {
+        "mean_half_width_95": 0.098,
+        "median_half_width_95": 0.0991,
+        "cov_95": 0.8
+      },
+      "P_init_kN": {
+        "mean_half_width_95": 0.0165,
+        "median_half_width_95": 0.016,
+        "cov_95": 0.9
+      },
+      "EA_J": {
+        "mean_half_width_95": 2.8676,
+        "median_half_width_95": 2.8254,
+        "cov_95": 0.8
+      }
+    },
+    "random_search_5seed": {
+      "hvs": [
+        0.7719,
+        0.7743,
+        0.7606,
+        0.7711,
+        0.7581
+      ],
+      "hv_mean": 0.7672,
+      "hv_std": 0.0066,
+      "feasible_counts": [
+        4636,
+        4706,
+        4609,
+        4652,
+        4600
+      ],
+      "feasible_mean": 4640.6
+    },
+    "loo_logistic": {
+      "N": 98,
+      "TN": 74,
+      "FP": 0,
+      "FN": 4,
+      "TP": 20,
+      "accuracy": 0.9592,
+      "sensitivity_buckling": 0.8333,
+      "specificity_stable": 1.0,
+      "coef_ci95_lo": [
+        8.9,
+        2.07,
+        1.8,
+        -17.0
+      ],
+      "coef_ci95_hi": [
+        10.83,
+        5.87,
+        5.22,
+        -14.11
+      ]
+    }
+  }
+}
