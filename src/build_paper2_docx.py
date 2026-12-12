@@ -358,8 +358,8 @@ def build_document():
         "regime (D/t ∈ [2.0, 5.7]), where local wall folding is suppressed and energy dissipation is governed instead by "
         "triaxial plastic barreling, progressive cross-sectional engagement, and global elastic–plastic sway buckling "
         "[17,18]. Thus, thin-walled frustum collapse rules cannot be transferred directly to compact pins: as demonstrated "
-        "in Section 4.2, compact thick-walled pins dissipate energy via triaxial barreling and softening-driven hinge "
-        "localization rather than progressive shell folding. Semi-crystalline and glassy thermoplastics such as polylactic acid (PLA) "
+        "in Section 4.2, their energy dissipation is governed by softening-driven plastic-hinge localization rather than "
+        "progressive shell folding. Semi-crystalline and glassy thermoplastics such as polylactic acid (PLA) "
         "exhibit pronounced post-yield compressive strain softening (a drop in true flow stress from ~52 MPa at yield "
         "toward ~28–35 MPa at large plastic strains) [17,31], whereas many polypropylene (PP) and fiber-reinforced "
         "formulations are modeled as nearly elastic–perfectly plastic (EPP) or mildly hardening [19–23]."
@@ -414,7 +414,7 @@ def build_document():
         "meshing produces severely skewed inner-bore elements with near-zero circumferential width; therefore, geometries "
         "with β ≥ 0.92 switch operationally to a conformal solid 5-block O-grid mesh (maximum cross-sectional area "
         "discontinuity ≤ 0.64%). At the thinnest corner of the design space (D_{b} = 10 mm, α = 0.50, β = 0.35), the "
-        "t_{min} = 0.875 mm (> 2 standard 0.40 mm FDM nozzle perimeters). Exact analytical volume and mass are:"
+        "minimum wall thickness is t_{min} = 0.875 mm (> 2 standard 0.40 mm FDM nozzle perimeters). Exact analytical volume and mass are:"
     )
 
     eq1 = (
@@ -597,8 +597,8 @@ def build_document():
     add_table_block(
         doc,
         "**Table 3.** Numerical verification and uncertainty-budget checks (mesh refinement, element type, imperfection, "
-        "stabilization, untied frictional end-contact, Explicit QS, re-hardening, and EPP controls). Inner-bore check "
-        "confirmed bore_closed = false (min radius ≥ 0.652 mm).",
+        "stabilization, untied frictional end-contact, Explicit QS, re-hardening, and EPP controls). Inner-bore checks "
+        "confirmed no inner-bore closure (min radius ≥ 0.652 mm).",
         ["Check Group", "Case Pair / Setting", "P_{init} (kN)", "SEA (kJ/kg)", "CFE (−)", "Sway (mm)", "ΔSEA / Sensitivity"],
         [
             ["Matched Fine Mesh", "Solid Baseline: Base vs. Fine (~3.5×)", "6.078 / 6.116", "17.00 / 17.43", "0.825 / 0.872", "0.69 / 0.96", "+2.5% discretization"],
