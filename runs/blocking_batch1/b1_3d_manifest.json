@@ -1,0 +1,79 @@
+[
+  {
+    "job_name": "ca3d_Solid_H228_sp38",
+    "geometry": "Solid_H228",
+    "s": 0.38,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "ca3d_Hollow_Taper_sp38",
+    "geometry": "Hollow_Taper",
+    "s": 0.38,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "ca3d_Solid_H228_sp52",
+    "geometry": "Solid_H228",
+    "s": 0.52,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "ca3d_Hollow_Taper_sp52",
+    "geometry": "Hollow_Taper",
+    "s": 0.52,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "ppk_max_sea",
+    "geometry": "ppk_max_sea",
+    "s": null,
+    "Db": 12.7722,
+    "alpha": 0.8348,
+    "H0": 23.9865,
+    "beta": 0.6677,
+    "mass_g": 2.84445,
+    "stroke_mm": 10.7939
+  },
+  {
+    "job_name": "ppk_knee",
+    "geometry": "ppk_knee",
+    "s": null,
+    "Db": 12.14,
+    "alpha": 0.9239,
+    "H0": 17.6018,
+    "beta": 0.8033,
+    "mass_g": 2.23579,
+    "stroke_mm": 7.9208
+  },
+  {
+    "job_name": "ppk_max_cfe",
+    "geometry": "ppk_max_cfe",
+    "s": null,
+    "Db": 14.4015,
+    "alpha": 0.9598,
+    "H0": 16.0,
+    "beta": 0.439,
+    "mass_g": 2.11471,
+    "stroke_mm": 7.2
+  }
+]

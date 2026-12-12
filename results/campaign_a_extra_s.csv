@@ -1,0 +1,5 @@
+job_name,geometry,s,SEA_kJ_kg,CFE,sway_mm
+ca3d_Solid_H228_sp38,Solid_H228,0.38,18.077,0.80139,1.6566
+ca3d_Hollow_Taper_sp38,Hollow_Taper,0.38,18.6484,0.80915,0.0805
+ca3d_Solid_H228_sp52,Solid_H228,0.52,15.8823,0.81414,1.1126
+ca3d_Hollow_Taper_sp52,Hollow_Taper,0.52,16.8037,0.83639,0.1233

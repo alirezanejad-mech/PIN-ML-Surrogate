@@ -1,0 +1,178 @@
+[
+  {
+    "job_name": "cax_Solid_H228_sm20",
+    "geometry": "Solid_H228",
+    "s": -0.2,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sm20",
+    "geometry": "Hollow_Taper",
+    "s": -0.2,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp00",
+    "geometry": "Solid_H228",
+    "s": 0.0,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp00",
+    "geometry": "Hollow_Taper",
+    "s": 0.0,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp15",
+    "geometry": "Solid_H228",
+    "s": 0.15,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp15",
+    "geometry": "Hollow_Taper",
+    "s": 0.15,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp30",
+    "geometry": "Solid_H228",
+    "s": 0.3,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp30",
+    "geometry": "Hollow_Taper",
+    "s": 0.3,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp38",
+    "geometry": "Solid_H228",
+    "s": 0.38,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp38",
+    "geometry": "Hollow_Taper",
+    "s": 0.38,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp46",
+    "geometry": "Solid_H228",
+    "s": 0.46,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp46",
+    "geometry": "Hollow_Taper",
+    "s": 0.46,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp52",
+    "geometry": "Solid_H228",
+    "s": 0.52,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp52",
+    "geometry": "Hollow_Taper",
+    "s": 0.52,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Solid_H228_sp60",
+    "geometry": "Solid_H228",
+    "s": 0.6,
+    "Db": 11.3581,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "mass_g": 2.84498,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "cax_Hollow_Taper_sp60",
+    "geometry": "Hollow_Taper",
+    "s": 0.6,
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  }
+]

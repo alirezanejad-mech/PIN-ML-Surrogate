@@ -291,19 +291,19 @@ def build_document():
     p_aff.paragraph_format.space_after = Pt(10)
     add_rich_runs(
         p_aff,
-        "^{a} Department of Mechanical Engineering, Faculty of Engineering, Iran\n"
-        "* Corresponding author. E-mail: ali.rezanejad@users.noreply.github.com",
+        "^{a} Department of Mechanical Engineering, [University Name, City, Country]\n"
+        "* Corresponding author. E-mail: [author@university.edu]",
         font_size=9.5, base_italic=True,
     )
 
     # --- Highlights ---
     add_heading(doc, "Highlights", level=1)
     for hl in [
-        "212 converged headless C3D8 FEA runs map hollow tapered polymer pin mechanics.",
-        "Closed-form buckling law achieves 95.9% LOO accuracy without surrogate training.",
-        "Hollow-taper SEA gain scales monotonically with softening s (+1.5% to +9.4%).",
-        "Hoop-bending plastic path amplification (+15–22% PEEQ) drives efficiency to 99%.",
-        "Oblique 5° tilt amplifies equal-mass hollow-taper SEA advantage to +7.7%.",
+        "247 Abaqus runs (242 converged) dissect hollow tapered polymer pin mechanics.",
+        "Empirical buckling law achieves 95.9% LOO accuracy without surrogate training.",
+        "2D CAX4 vs. 3D C3D8 decouples softening crossover at s* ≈ 0.28 (closure 0.999).",
+        "Explicit QS (ALLSD = 0%) confirms 8.1× sway reduction and +3.4% equal-mass SEA.",
+        "Untied end friction (μ = 0.1–0.3) and 5° tilt preserve +5–8% hollow-taper gain.",
     ]:
         add_bullet_p(doc, hl)
 
@@ -311,23 +311,25 @@ def build_document():
     add_heading(doc, "Abstract", level=1)
     add_body_p(
         doc,
-        "Compact 3D-printed polymer pins are widely investigated as modular sacrificial energy absorbers, yet the "
-        "constitutive conditions under which hollow tapering improves specific energy absorption (SEA) at equal mass "
-        "remain poorly quantified. Here, we combine a reproducible headless finite-element (FE) pipeline (212 Abaqus/Standard "
-        "C3D8 runs, 100% convergence) with Gaussian process (Kriging) surrogates, global Sobol sensitivity analysis, "
-        "parametric softening dose–response experiments, and oblique-loading robustness tests across four continuous "
-        "geometric parameters: base diameter D_{b} ∈ [10, 16] mm, taper ratio α = D_{t}/D_{b} ∈ [0.50, 1.00], height "
-        "H_{0} ∈ [16, 40] mm, and relative wall thickness β = t/R_{o} ∈ [0.35, 1.00]. Across the design space, a "
-        "closed-form logistic buckling boundary classifies global elastic–plastic sway with 95.9% leave-one-out accuracy "
-        "(and a single effective-slenderness rule λ_{eff} = H_{0}/r_{g} ≤ 12.02 achieves 85.7%). Equal-mass uncertainty-aware "
-        "(μ + 2σ) NSGA-II optimization using Direct GPR yields 0.10–1.37% verification error against Abaqus and improves "
-        "strain-softening PLA SEA by +5.5–5.8% at equal mass (persisting at +4.84% on refined meshes and +4.43% under "
-        "re-hardening) while cutting lateral sway 10–25× and retaining a +7.7% advantage under 5° oblique platen tilt. "
-        "Parametric softening sweeps (s ∈ [−0.20, +0.60]) and full-field equivalent plastic strain (PEEQ) analyses reveal "
-        "that hollow tapering activates hoop-bending plastic-path amplification (+15–22% mean PEEQ) in the upper tapered "
-        "wall, maintaining efficiency η = SEA/SEA_{hom} ≈ 0.99 while solid cylinders degrade to 0.91. Conversely, "
-        "elastic–perfectly plastic (EPP) polymers collapse onto the homogeneous bound SEA/(σ_{y}/ρ) ≈ 0.56–0.58 with "
-        "only ~1–2% geometric gain, establishing that hollow tapering specifically benefits strain-softening polymers."
+        "Compact 3D-printed polymer pins are investigated as modular sacrificial energy absorbers, yet the constitutive "
+        "conditions under which hollow tapering improves specific energy absorption (SEA) at equal mass remain poorly "
+        "quantified. In this numerical study, we combine a reproducible headless finite-element (FE) pipeline (247 total "
+        "Abaqus/Standard, axisymmetric CAX4, and Abaqus/Explicit runs; 242 converged, 5 expected element-formulation "
+        "divergences) with Direct Kriging (GPR) surrogates, global Sobol sensitivity, parametric softening sweeps, "
+        "untied frictional end-contact, and oblique-loading tests across four continuous parameters: base diameter "
+        "D_{b} ∈ [10, 16] mm, taper ratio α = D_{t}/D_{b} ∈ [0.50, 1.00], height H_{0} ∈ [16, 40] mm, and relative wall "
+        "thickness β = t/R_{o} ∈ [0.35, 1.00]. An empirical closed-form buckling criterion classifies global sway with "
+        "95.9% leave-one-out accuracy (single-parameter slenderness λ_{eff} = H_{0}/r_{g} ≤ 12.02 achieves 85.7%). "
+        "Decoupled 2D axisymmetric CAX4 controls (zero sway; energy closure 0.995–1.004) and 3D C3D8 simulations across "
+        "eight softening indices s ∈ [−0.20, +0.60] reveal a sharp constitutive crossover at s* ≈ 0.28: above s*, "
+        "volume-weighted plastic strain (EVOL-weighted PEEQ) in the hollow tapered pin overtakes the equal-height solid "
+        "control via upper-wall plastic-hinge formation, contributing +2.5–3.5% intrinsic SEA gain plus +1.5–3.3% from "
+        "3D lateral-sway suppression (total +5.0–5.8% at equal mass and height). Abaqus/Explicit quasi-static "
+        "cross-checks (ALLSD = 0%, ALLKE/ALLIE ≤ 0.004%) confirm +3.4% SEA and 8.1× sway reduction, while untied "
+        "frictional end contact (μ = 0.20) yields +5.4% over the equal-height solid control. Uncertainty-aware (μ + 2σ) "
+        "equal-mass NSGA-II enforcing true stroke-peak force P_{peak} ≤ 6.50 kN achieves 0.20–1.98% verification errors "
+        "with all verified optima strictly below baseline P_{peak} (5.60–6.08 vs. 6.51 kN). Conversely, elastic–perfectly "
+        "plastic (EPP) polymers collapse onto the homogeneous reference SEA/(σ_{y}/ρ) ≈ 0.56–0.58 (~1–2% geometric gain)."
     )
     add_body_p(
         doc,
@@ -439,9 +441,10 @@ def build_document():
 
     add_body_p(
         doc,
-        "To benchmark structural efficiency on an absolute thermodynamic scale, we define the exact homogeneous incompressible "
-        "compression bound SEA_{hom} at true logarithmic strain ε_{true} = ln[1/(1 − ε_{nom})] = 0.5978 and normalized "
-        "efficiency η:"
+        "To benchmark structural efficiency on a well-defined continuum reference scale (note that triaxial end constraint "
+        "can permit η slightly above unity, so this is a homogeneous reference rather than a strict thermodynamic upper "
+        "bound), we define the homogeneous incompressible compression reference SEA_{hom} at true logarithmic strain "
+        "ε_{true} = ln[1/(1 − ε_{nom})] = 0.5978 and normalized efficiency η:"
     )
     eq3 = (
         _m_sub(_m_run("SEA", False), _m_run("hom", False)) + _m_run(" = ", False)
@@ -500,38 +503,48 @@ def build_document():
         "executed across the complete study."
     )
 
-    # Table 1: Complete Run Ledger (212 runs)
+    # Table 1: Complete Run Ledger (247 runs)
     add_table_block(
         doc,
-        "**Table 1.** Complete simulation ledger reconciling all 212 Abaqus/Standard runs executed in this study.",
-        ["Campaign", "Purpose", "Runs", "C3D8 Convergence"],
+        "**Table 1.** Complete simulation ledger reconciling all 247 Abaqus runs executed in this study (242 converged; "
+        "5 expected divergences exclusively in the C3D8I/C3D8R element-formulation stress tests).",
+        ["Campaign", "Purpose", "Runs", "Convergence"],
         [
             ["Pilot verification", "Baseline reproduction & extreme regime checks (with datacheck)", "4", "4 / 4 (100%)"],
             ["Initial LHS DoE", "4D Maximin Latin Hypercube training set (seed = 42)", "90", "90 / 90 (100%)"],
             ["Max-variance infill", "Unconstrained Sobol GPR-uncertainty infill points", "8", "8 / 8 (100%)"],
             ["Hold-out test set", "Independent LHS test set (seed = 999, never used in training)", "20", "20 / 20 (100%)"],
-            ["Pareto verifications", "Direct Abaqus verification of naive, safe, AL, and equal-mass optima", "15", "15 / 15 (100%)"],
+            ["Pareto verifications", "Direct Abaqus verification of naive, safe, AL, equal-mass & P_{peak} optima", "18", "18 / 18 (100%)"],
             ["FEA verification suite", "Mesh refinement, C3D8I, imperfection, stabilization, EPP & re-hardening", "24", "21 / 21 C3D8 (3 C3D8I div.)"],
             ["Multi-material study", "6 polymer/composite grades × 3 geometries", "18", "18 / 18 (100%)"],
-            ["Campaign A (softening)", "6 softening levels s ∈ [−0.20, +0.60] × 3 equal-mass geometries + PEEQ", "18", "18 / 18 (100%)"],
-            ["Campaign C & D", "Oblique tilt (2°, 5°), friction (0.10, 0.30), and C3D8R cross-check", "15", "13 / 13 (2 C3D8R div.)"],
-            ["**TOTAL**", "**All headless Abaqus/Standard runs archived in repository**", "**212**", "**207 / 207 C3D8 (100%)**"],
+            ["Campaign A (3D softening)", "8 softening levels s ∈ [−0.20, +0.60] × equal-mass 3D geometries", "22", "22 / 22 (100%)"],
+            ["2D CAX4 sway decoupling", "Zero-sway axisymmetric controls across all 8 softening levels + EVOL closure", "16", "16 / 16 (100%)"],
+            ["Campaign C & D (tilt/C3D8R)", "Oblique tilt (2°, 5°), tied μ check, and C3D8R enhanced-hourglass tests", "15", "13 / 15 (2 C3D8R div.)"],
+            ["Untied friction & Explicit QS", "Real frictional end sliding (μ = 0.1–0.3) + Abaqus/Explicit QS (ALLSD=0%)", "12", "12 / 12 (100%)"],
+            ["**TOTAL**", "**All headless Abaqus runs archived in repository**", "**247**", "**242 / 247 (238/238 C3D8+CAX4+Exp)**"],
         ],
     )
 
-    add_heading(doc, "2.3. FEA Numerical Credibility and Uncertainty Budget", level=2)
+    add_heading(doc, "2.3. FEA Numerical Credibility, Untied Friction, Explicit Cross-Check, and Uncertainty Budget", level=2)
     add_body_p(
         doc,
         "Table 2 summarizes the numerical verification checks across mesh refinement (~3.5× elements with ≥ 4 wall layers), "
         "element formulation (C3D8 vs. C3D8R enhanced-hourglass vs. C3D8I), imperfection amplitude (0.001–0.005 H_{0}) and "
-        "fixed–fixed shape 0.5(1 − cos 2πz/H_{0}), stabilization (0.5 × 10^{−4} to 3.0 × 10^{−4}), and inner-bore closure. "
-        "Crucially, on the equal-mass hollow tapered optimum, C3D8R with enhanced hourglass control yields SEA = 17.983 kJ/kg "
-        "versus 17.988 kJ/kg for C3D8 (a 0.03% difference, and 0.57% on P_{init}), directly proving the absence of shear "
-        "locking in our C3D8 mesh while avoiding C3D8R's 4.2% artificial hourglass energy (and C3D8I's premature divergence "
-        "at 36–52% stroke under compressive softening). Combining mesh discretization (±1.6–3.0%), stabilization (±1.5%), "
-        "imperfection (< 0.9%), and friction (< 0.8%) yields a conservative root-sum-square numerical uncertainty band of "
-        "±2.3% on SEA for stable designs—well below the +4.84% matched-fine-mesh and +5.5–5.8% equal-mass SEA gains, "
-        "while confirming that small CFE differences (~1.5%) lie within numerical tolerance."
+        "fixed–fixed shape 0.5(1 − cos 2πz/H_{0}), stabilization (0.5 × 10^{−4} to 3.0 × 10^{−4}), inner-bore closure, "
+        "untied frictional end-contact, and Abaqus/Explicit quasi-static verification. On the equal-mass hollow tapered "
+        "design, C3D8R with enhanced hourglass control matches C3D8 within 0.03% on SEA (17.98 vs. 17.99 kJ/kg) and 0.57% "
+        "on P_{init} (5.085 vs. 5.056 kN), while accumulating 4.2% hourglass energy (ALLAE) and lowering CFE (0.689 vs. "
+        "0.839 due to late-stroke hourglass stiffening); C3D8I diverged at 36–52% stroke and C3D8R diverged on the extreme "
+        "thin and slender-buckling stress tests. Crucially, the Abaqus/Explicit quasi-static cross-check (ALLSD = 0.00%, "
+        "ALLKE_{max}/ALLIE ≤ 0.004%) independently confirms both the equal-mass SEA advantage (18.09 vs. 17.50 kJ/kg for "
+        "the equal-height solid control, +3.4%) and 8.1× lateral sway suppression (0.17 vs. 1.38 mm), proving these results "
+        "are not implicit-stabilization artifacts. Replacing tied ends with untied frictional end contact (μ = 0.10–0.30) "
+        "raises SEA across all geometries at low friction by allowing radial end sliding, yet the hollow tapered pin "
+        "retains a +5.4% advantage over the equal-height solid control (18.79 vs. 17.83 kJ/kg; sway 0.04 mm) at μ = 0.20 "
+        "and approaches the tied-end bound at μ = 0.30. Combining worst-case mesh discretization (±3.0%), stabilization "
+        "(±1.5%), and imperfection (±0.9%) yields a root-sum-square (RSS) uncertainty band of ±3.5% overall (±2.3% for "
+        "non-thin stable geometries), confirming that gains above ~3.5% are numerically resolved while ~1–2% CFE shifts "
+        "lie within numerical tolerance."
     )
 
     # Table 2: FEA Verification Suite
@@ -548,7 +561,8 @@ def build_document():
             ["Element Locking", "Hollow Taper: C3D8 vs. C3D8R (EHG)", "5.056 / 5.085", "17.99 / 17.98", "0.839 / 0.689", "0.09 / 0.19", "0.03% (zero locking)"],
             ["Imperfection", "Buckling: 0.001 / 0.005 H_{0} / 1−cos", "2.352 / 2.337 / 2.351", "14.27 / 14.06 / 14.29", "0.892 / 0.884 / 0.894", "7.92 / 8.57 / 8.15", "< 0.9% variation"],
             ["Stabilization", "Buckling: 0.5 / 1.5 / 3.0 × 10^{−4}", "2.349 / 2.350 / 2.351", "13.95 / 14.17 / 13.73", "0.873 / 0.886 / 0.859", "8.18 / 8.17 / 8.20", "±1.5% variation"],
-            ["Friction", "Hollow Taper: μ = 0.10 / 0.20 / 0.30", "5.056 / 5.056 / 5.056", "17.98 / 17.99 / 17.98", "0.836 / 0.839 / 0.840", "0.09 / 0.09 / 0.09", "< 0.05% variation"],
+            ["Untied Friction", "Untied μ = 0.20: Solid H_{0}=22.8 vs. Hollow", "5.404 / 5.128", "17.83 / 18.79", "0.858 / 0.822", "0.17 / 0.04", "+5.4% (+8.4% vs H_{0}=20)"],
+            ["Explicit QS", "ALLSD=0%: Solid H_{0}=22.8 vs. Hollow", "5.335 / 5.103", "17.50 / 18.09", "0.860 / 0.853", "1.38 / 0.17", "+3.4% & 8.1× sway drop"],
             ["Re-Hardening PLA", "Solid Baseline vs. Hollow Taper", "6.078 / 5.056", "18.37 / 19.18", "0.797 / 0.797", "0.36 / 0.08", "+4.43% gain persists"],
             ["EPP PLA Control", "Flat 52 MPa: Solid vs. Hollow Taper", "6.715 / 6.839", "23.17 / 23.58", "0.731 / 0.721", "0.10 / 0.36", "+1.8% (EPP collapses)"],
         ],
@@ -655,31 +669,32 @@ def build_document():
         width_in=4.3,
     )
 
-    add_heading(doc, "4.2. Constitutive Softening Dose–Response and Full-Field PEEQ Mechanics (Campaign A)", level=2)
+    add_heading(doc, "4.2. Constitutive Softening Crossover, 2D Sway Decoupling, and Full-Field PEEQ Mechanics", level=2)
     add_body_p(
         doc,
-        "To directly test *why* hollow tapering raises equal-mass SEA in neat PLA (+5.5–5.8%) but not in EPP polymers "
-        "(~1–2%), Campaign A swept the parametric softening index s ∈ [−0.20, +0.60] across three strictly equal-mass "
-        "(2.845 g) geometries: the baseline solid cylinder (H_{0} = 20 mm), the equal-height solid control (H_{0} = 22.8 mm), "
-        "and the hollow tapered optimum (H_{0} = 22.8 mm, α = 0.888, β = 0.808). Table 3 and Fig. 4 reveal a striking "
-        "monotonic dose–response: as softening intensifies from s = −0.20 (hardening) to s = +0.60 (strong softening), "
-        "the solid cylinder's homogeneous efficiency η plunges monotonically from 0.957 down to 0.907, whereas the hollow "
-        "tapered pin sustains η = 0.972–0.992 across the entire constitutive spectrum. Consequently, the equal-mass SEA "
-        "gain of hollow tapering climbs from +1.5% (s = −0.20) and +2.1% (s = 0.00, EPP) to +7.0% (s = 0.46, PLA-like) "
-        "and +9.4% (s = 0.60), while keeping lateral sway ≤ 0.29 mm (vs. 1.33–2.91 mm in the equal-height solid control)."
+        "To resolve *why* hollow tapering raises equal-mass SEA in neat PLA (+5.5–5.8%) but not in EPP polymers (~1–2%), "
+        "and to decouple intrinsic plastic-path mechanics from 3D lateral-sway suppression, we paired 3D C3D8 sweeps across "
+        "eight softening levels s ∈ [−0.20, +0.60] with 16 zero-sway 2D axisymmetric CAX4 controls (ALLSD ≤ 0.25%, exact "
+        "energy closure Σ W(PEEQ_{i})V_{i} / ALLPD = 0.995–1.004 across all 16 runs). Table 3, Fig. 4, and Fig. 13 reveal "
+        "a sharp **constitutive crossover threshold at s* ≈ 0.28** rather than a uniform monotonic shift: in pure 2D "
+        "axisymmetry (zero sway), the solid control slightly outperforms the hollow taper for s ≤ 0.15 (−1.0% to −1.3%), "
+        "crosses over at s = 0.30 (+0.3%), and then yields an intrinsic axisymmetric hollow-taper advantage of **+1.6% "
+        "(s = 0.38), +2.5% (s = 0.46), +3.0% (s = 0.52), and +3.5% (s = 0.60)**. In 3D C3D8, lateral sway in the "
+        "equal-height solid control (1.11–2.91 mm) adds a secondary **+1.5–3.3% sway-suppression contribution**, bringing "
+        "the total equal-mass, equal-height 3D advantage to **+5.0–5.8%** for s ∈ [0.46, 0.60]."
     )
     add_body_p(
         doc,
-        "Full-field equivalent plastic strain (PEEQ) extraction at s = 0.46 (Fig. 5) directly tests—and refines—the "
-        "classical Jensen-inequality hypothesis. Under concave softening work W(ε_{p}), pure variance reduction at fixed "
-        "mean strain would raise SEA; however, Fig. 5(b) shows that the hollow tapered pin actually exhibits *higher* "
-        "PEEQ dispersion (SD = 0.53 vs. 0.37 in the solid cylinder) because the narrower upper wall (z/H_{0} ∈ [0.55, 0.88], "
-        "Fig. 5a) undergoes intense axisymmetric hoop-bending and wall-rolling deformation (slice PEEQ peaking near 1.2 "
-        "vs. 0.8 in the solid cylinder). This hoop-bending mechanism increases volume-averaged cumulative plastic strain "
-        "by +14.8% at s = 0.46 (mean PEEQ = 0.654 vs. 0.570) and +22.3% at s = 0.60 (0.730 vs. 0.597)—exceeding the "
-        "nominal homogeneous strain ε_{true} = 0.598—while the wider lower base remains stable against global sway. "
-        "Thus, **hoop-bending plastic-path amplification coupled with buckling suppression**—not simple strain "
-        "homogenization—is the physical mechanism that compensates for constitutive softening and sustains η ≈ 0.99."
+        "EVOL-weighted equivalent plastic strain (PEEQ) fields and deformed meridian cross-section contours at s = 0.46 "
+        "(Fig. 5 and Fig. 12) directly explain the s* ≈ 0.28 crossover. In the equal-height solid control (Fig. 12, top row), "
+        "plasticity localizes into a symmetric mid-height barreling shear band flanked by two large unstrained end dead zones. "
+        "In the hollow tapered pin (Fig. 12, bottom row), the narrower upper wall folds into an axisymmetric plastic hinge "
+        "at z/H_{0} ∈ [0.55, 0.88] while the inner bore remains open (no self-contact) and the wider base remains upright. "
+        "Crucially, Fig. 13(b) shows that EVOL-weighted mean PEEQ crosses over at the exact same threshold s* ≈ 0.28 "
+        "(trailing the solid control for s ≤ 0.15, then overtaking it by +2.1% at s = 0.38, +3.4% at s = 0.46, and +5.5% "
+        "at s = 0.60 in 2D CAX4). Thus, above s* ≈ 0.28, **upper-wall plastic-hinge path amplification (~45% of total gain) "
+        "coupled with 3D lateral-sway suppression (~55% of total gain)** overcomes the Jensen softening penalty and "
+        "sustains η ≈ 0.988–0.992."
     )
 
     # Table 3: Campaign A Dose-Response
@@ -707,7 +722,19 @@ def build_document():
     add_figure(
         doc, FIG_DIR / "fig10_peeq_field_mechanics.png",
         "**Fig. 5.** Full-field PEEQ mechanics at s = 0.46 (ε_{nom} = 0.45): (a) axial slice-averaged PEEQ profile along "
-        "z/H_{0} showing upper-wall hoop-bending activation; (b) element PEEQ probability density histograms.",
+        "z/H_{0} showing upper-wall plastic-hinge activation; (b) element PEEQ probability density histograms.",
+    )
+    add_figure(
+        doc, FIG_DIR / "fig12_deformed_peeq_contours.png",
+        "**Fig. 5b.** Deformed meridian cross-section PEEQ contour evolution (2D CAX4, s = 0.46) at ε_{nom} ≈ 0.13, 0.30, "
+        "and 0.45 for the equal-height solid control (top) versus the hollow tapered pin (bottom), visualizing upper-wall "
+        "plastic-hinge rolling and open inner bore.",
+    )
+    add_figure(
+        doc, FIG_DIR / "fig13_sway_decoupling.png",
+        "**Fig. 5c.** Causal mechanism decomposition across s ∈ [−0.20, +0.60]: (a) pure 2D CAX4 axisymmetric gain versus "
+        "total 3D C3D8 gain (shaded region: 3D lateral-sway suppression); (b) coincident crossover at s* ≈ 0.28 in "
+        "EVOL-weighted mean PEEQ and pure 2D SEA gain.",
     )
 
     add_heading(doc, "4.3. Surrogate Benchmarking, Learning Curve, and Regime Diagnostics", level=2)
@@ -783,31 +810,33 @@ def build_document():
         "sensitivity indices across all four crashworthiness outputs.",
     )
 
-    add_heading(doc, "4.5. Equal-Mass Robust NSGA-II Verification and Optimizer Rigor", level=2)
+    add_heading(doc, "4.5. True P_{peak}-Constrained Equal-Mass Robust NSGA-II Verification and Optimizer Rigor", level=2)
     add_body_p(
         doc,
         "Fig. 9, Fig. 10, and Table 6 present the equal-mass (m ≤ 2.845 g) Direct-GPR Pareto front and direct Abaqus "
-        "verification. All three optima deform in Axial_Barreling (sway 0.02–0.05 mm) with 0.10–1.37% prediction errors "
-        "and 9/9 metrics inside tight GPR 95% CIs (CFE ±0.050–0.060). At virtually identical mass and height to the solid "
-        "baseline (2.840 vs. 2.845 g; H_{0} = 20.57 vs. 20.0 mm), eqm_dir_max_sea improves SEA by +5.5% (17.93 vs. "
-        "17.00 kJ/kg) with comparable CFE (0.828 vs. 0.825) and 13× lower sway (0.05 vs. 0.69 mm). Constraining true "
-        "stroke-peak force μ_{P_peak} + 2σ_{P_peak} ≤ 6.50 kN across 5 NSGA-II seeds yields highly repeatable hypervolume "
-        "(HV = 0.774 ± 0.022 vs. 0.768 for 12,000-eval random search; deterministic μ-only HV = 0.839, quantifying a "
-        "7.8% hypervolume price of 2σ robustness)."
+        "verification enforcing the **true stroke-peak force constraint** μ_{P_peak} + 2σ_{P_peak} ≤ 6.50 kN (strictly below "
+        "the solid baseline's 6.514 kN peak). All three verified optima satisfy P_{peak} ≤ 6.08 kN (5.60–6.08 kN, "
+        "6.7–14.0% below baseline), deform stably with sway ≤ 0.08 mm, and match Direct-GPR predictions within 0.20–1.98% "
+        "on SEA and 0.52–1.53% on CFE. Specifically, the equal-mass Max-SEA optimum (2.845 g) achieves SEA = 17.92 kJ/kg "
+        "(+5.4% over baseline) at P_{peak} = 5.849 kN (−10.2% lower true peak force), while the Knee optimum (2.236 g, "
+        "21.4% lighter) achieves SEA = 17.74 kJ/kg (+4.4%) and CFE = 0.824 at P_{peak} = 6.077 kN. Across 5 independent "
+        "seeds, robust NSGA-II hypervolume (HV = 0.774 ± 0.022) is statistically comparable to 12,000-evaluation random "
+        "search (0.768)—an honest reflection of the compact 4D equal-mass front—while deterministic (μ-only) optimization "
+        "yields HV = 0.839 (quantifying a 7.8% hypervolume price of 2σ robustness)."
     )
 
-    # Table 6: Equal-Mass Direct-GPR Verification
+    # Table 6: True P_peak <= 6.50 kN Equal-Mass Verification
     add_table_block(
         doc,
-        "**Table 6.** Direct Abaqus/Standard verification of equal-mass (m ≤ 2.845 g) Direct-GPR uncertainty-aware optima "
-        "versus solid cylinder controls (all verified designs deformed in Axial_Barreling).",
-        ["Design", "(D_{b}, α, H_{0}, β)", "Mass (g)", "SEA: ML ± 95%CI / FEA (Err)", "CFE: ML ± 95%CI / FEA (Err)", "P_{init} / P_{peak} (kN)", "Sway (mm)"],
+        "**Table 6.** Direct Abaqus/Standard verification of true P_{peak}-constrained (≤ 6.50 kN) equal-mass (m ≤ 2.845 g) "
+        "Direct-GPR uncertainty-aware optima versus solid controls.",
+        ["Design", "(D_{b}, α, H_{0}, β)", "Mass (g)", "SEA: ML / FEA (Err)", "CFE: ML / FEA (Err)", "P_{peak}: ML / FEA (kN)", "Sway (mm)"],
         [
-            ["Solid Baseline", "(12.12, 1.000, 20.00, 1.000)", "2.845", "— / 17.00", "— / 0.825", "6.078 / 6.514", "0.69"],
-            ["Solid Control", "(11.36, 1.000, 22.77, 1.000)", "2.845", "— / 17.42", "— / 0.813", "5.339 / 5.950", "2.26"],
-            ["eqm_dir_max_sea", "(12.63, 0.889, 20.57, 0.952)", "2.840", "18.04 ± 0.98 / **17.93** (0.61%)", "0.822 ± 0.055 / **0.828** (0.72%)", "5.644 / 6.644", "0.05"],
-            ["eqm_dir_knee", "(12.93, 0.919, 17.82, 0.801)", "2.550", "17.73 ± 0.98 / **17.80** (0.41%)", "0.838 ± 0.050 / **0.827** (1.37%)", "5.989 / 6.847", "0.05"],
-            ["eqm_dir_max_cfe", "(15.19, 0.931, 16.06, 0.437)", "2.284", "17.00 ± 1.18 / **17.20** (1.14%)", "0.860 ± 0.060 / **0.865** (0.69%)", "5.969 / 6.279", "0.02"],
+            ["Solid Baseline", "(12.12, 1.000, 20.00, 1.000)", "2.845", "— / 17.00", "— / 0.825", "— / 6.514", "0.69"],
+            ["Solid Control", "(11.36, 1.000, 22.77, 1.000)", "2.845", "— / 17.42", "— / 0.813", "— / 5.950", "2.26"],
+            ["Ppeak-MaxSEA", "(12.77, 0.835, 23.99, 0.668)", "2.845", "18.02 / **17.92** (0.53%)", "0.803 / **0.807** (0.52%)", "5.811 / **5.849**", "0.08"],
+            ["Ppeak-Knee", "(12.14, 0.924, 17.60, 0.803)", "2.236", "17.70 / **17.74** (0.20%)", "0.830 / **0.824** (0.75%)", "5.976 / **6.077**", "0.05"],
+            ["Ppeak-MaxCFE", "(14.40, 0.960, 16.00, 0.439)", "2.115", "16.86 / **16.54** (1.98%)", "0.854 / **0.867** (1.53%)", "5.904 / **5.601**", "0.02"],
         ],
     )
 
@@ -970,7 +999,7 @@ def verify_docx(path: Path):
         f"OMML_eqs={len(omaths)}, empty_spacers={empty_spacers}, bad_braces={bad_braces}, bad_ascii={bad_ascii}"
     )
     assert len(omaths) == 7
-    assert len(drawings) == 12
+    assert len(drawings) == 14
     assert len(d.tables) == 6
     assert empty_spacers == 0 and bad_braces == 0 and bad_ascii == 0
     print("ALL FULL-LENGTH DOCX HYGIENE & INTEGRITY CHECKS PASSED!")

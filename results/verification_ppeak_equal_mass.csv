@@ -1,0 +1,4 @@
+Design,Db,alpha,H0,beta,mass_g,SEA_ML,SEA_FEA,SEA_err_pct,CFE_ML,CFE_FEA,CFE_err_pct,Ppeak_ML,Ppeak_FEA,Ppeak_ok_le650,sway_mm,Mode
+ppk_max_sea,12.7722,0.8348,23.9865,0.6677,2.8445,18.017,17.9212,0.53,0.8032,0.80743,0.52,5.811,5.849,True,0.0771,Progressive_Hardening
+ppk_knee,12.14,0.9239,17.6018,0.8033,2.2358,17.702,17.7369,0.2,0.83,0.82386,0.75,5.976,6.0769,True,0.0518,Axial_Barreling
+ppk_max_cfe,14.4015,0.9598,16.0,0.439,2.1147,16.862,16.5354,1.98,0.8538,0.86706,1.53,5.904,5.6013,True,0.0217,Axial_Barreling

@@ -1,0 +1,13 @@
+job_name,group,geometry,mu,P_init_kN,P_peak_kN,SEA_kJ_kg,CFE,sway_mm,ALLSD_pct,ALLAE_pct,mode
+untied_Solid_H20_mu10,untied_fric,Solid_H20,0.1,6.1553,6.1553,17.5444,0.90102,0.1906,1.9703,0.0,Axial_Barreling
+untied_Solid_H20_mu20,untied_fric,Solid_H20,0.2,6.1178,6.1178,17.3367,0.89581,0.2628,1.6872,0.0,Axial_Barreling
+untied_Solid_H20_mu30,untied_fric,Solid_H20,0.3,6.1061,6.1061,17.0205,0.88116,0.5448,0.6578,0.0,Axial_Barreling
+exp_Solid_H20,explicit_qs,Solid_H20,0.2,6.084,6.4502,17.6466,0.86483,0.222,0.0,4.0514,Axial_Barreling
+untied_Solid_H228_mu10,untied_fric,Solid_H228,0.1,5.4483,5.8378,18.3719,0.87369,0.1053,2.7313,0.0,Axial_Barreling
+untied_Solid_H228_mu20,untied_fric,Solid_H228,0.2,5.4039,5.7675,17.8333,0.85841,0.165,2.6406,0.0,Axial_Barreling
+untied_Solid_H228_mu30,untied_fric,Solid_H228,0.3,5.3699,5.3699,17.1338,0.88582,1.5278,0.7301,0.0,Axial_Barreling
+exp_Solid_H228,explicit_qs,Solid_H228,0.2,5.3353,5.6518,17.4981,0.85952,1.3752,0.0,4.0474,Axial_Barreling
+untied_Hollow_Taper_mu10,untied_fric,Hollow_Taper,0.1,5.1121,6.3476,18.7659,0.82047,0.1837,5.1887,0.0,Axial_Barreling
+untied_Hollow_Taper_mu20,untied_fric,Hollow_Taper,0.2,5.1285,6.3488,18.7929,0.8215,0.0407,4.1387,0.0,Axial_Barreling
+untied_Hollow_Taper_mu30,untied_fric,Hollow_Taper,0.3,5.0585,5.7522,17.6161,0.84992,0.0878,1.2364,0.0,Axial_Barreling
+exp_Hollow_Taper,explicit_qs,Hollow_Taper,0.2,5.1029,5.8895,18.0931,0.85259,0.1655,0.0,6.2476,Axial_Barreling
