@@ -1,0 +1,98 @@
+[
+  {
+    "job_name": "ctrl_solid_H2277",
+    "group": "causal_ctrl",
+    "Db": 11.3582,
+    "alpha": 1.0,
+    "H0": 22.7727,
+    "beta": 1.0,
+    "fine": false,
+    "rehard": false,
+    "mass_g": 2.84504,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "fine_v11_base",
+    "group": "fine_mesh",
+    "Db": 12.12,
+    "alpha": 1.0,
+    "H0": 20.0,
+    "beta": 1.0,
+    "fine": true,
+    "rehard": false,
+    "mass_g": 2.84504,
+    "stroke_mm": 9.0
+  },
+  {
+    "job_name": "fine_eqm_max_sea",
+    "group": "fine_mesh",
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "fine": true,
+    "rehard": false,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "rehard_v11_base",
+    "group": "rehard",
+    "Db": 12.12,
+    "alpha": 1.0,
+    "H0": 20.0,
+    "beta": 1.0,
+    "fine": false,
+    "rehard": true,
+    "mass_g": 2.84504,
+    "stroke_mm": 9.0
+  },
+  {
+    "job_name": "rehard_eqm_max_sea",
+    "group": "rehard",
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "fine": false,
+    "rehard": true,
+    "mass_g": 2.844,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "eqm_dir_max_sea",
+    "group": "eqm_direct_gpr",
+    "Db": 12.634,
+    "alpha": 0.8888,
+    "H0": 20.5732,
+    "beta": 0.9523,
+    "fine": false,
+    "rehard": false,
+    "mass_g": 2.83958,
+    "stroke_mm": 9.2579
+  },
+  {
+    "job_name": "eqm_dir_knee",
+    "group": "eqm_direct_gpr",
+    "Db": 12.925,
+    "alpha": 0.9188,
+    "H0": 17.8207,
+    "beta": 0.8011,
+    "fine": false,
+    "rehard": false,
+    "mass_g": 2.5502,
+    "stroke_mm": 8.0193
+  },
+  {
+    "job_name": "eqm_dir_max_cfe",
+    "group": "eqm_direct_gpr",
+    "Db": 15.1858,
+    "alpha": 0.9312,
+    "H0": 16.0623,
+    "beta": 0.4367,
+    "fine": false,
+    "rehard": false,
+    "mass_g": 2.28414,
+    "stroke_mm": 7.228
+  }
+]
