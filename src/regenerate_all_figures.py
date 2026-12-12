@@ -213,7 +213,7 @@ def main():
 
     ax.scatter([v11_base["CFE"]], [v11_base["SEA_kJ_kg"]], marker="*", s=230, color="#ff7f0e",
                edgecolors="k", lw=0.8, zorder=7,
-               label=f"V11 Baseline Solid Cyl. (H0=20, SEA={v11_base['SEA_kJ_kg']:.2f})")
+               label=f"Solid Baseline (H0=20 mm, SEA={v11_base['SEA_kJ_kg']:.2f})")
     ax.scatter([ctrl["CFE"]], [ctrl["SEA_kJ_kg"]], marker="P", s=130, color="#8c564b",
                edgecolors="k", lw=0.7, zorder=7,
                label=f"Equal-Mass Solid Control (H0=22.8, SEA={ctrl['SEA_kJ_kg']:.2f})")
@@ -242,7 +242,7 @@ def main():
     # fig6: Equal-Mass Force-Strain Curves & Bar Comparison
     fig, axes = plt.subplots(1, 2, figsize=(12.4, 4.8))
     axes[0].plot(np.array(v11_base["curve_u_mm"]) / float(v11_base["H0"]), v11_base["curve_f_kN"],
-                 "k--", lw=2.0, label="V11 Baseline (Solid, H0=20 mm)")
+                 "k--", lw=2.0, label="Solid Baseline (H0=20 mm)")
     axes[0].plot(np.array(ctrl["curve_u_mm"]) / float(ctrl["H0"]), ctrl["curve_f_kN"],
                  color="#8c564b", ls="-.", lw=1.8, label="Solid Control (Equal-Mass, H0=22.8 mm)")
     for k, (mk, col, short) in styles.items():
@@ -255,7 +255,7 @@ def main():
     axes[0].set_title("(a) Equal-Mass Abaqus/Standard Force-Strain Curves")
     axes[0].legend(frameon=True, fontsize=7.8, loc="lower right")
 
-    names = ["V11 Base\n(2.85 g)", "Solid Ctrl\n(2.85 g)", "EqM\nMax-SEA", "EqM\nKnee", "EqM\nMax-CFE"]
+    names = ["Solid Base\n(2.85 g)", "Solid Ctrl\n(2.85 g)", "EqM\nMax-SEA", "EqM\nKnee", "EqM\nMax-CFE"]
     seas = [v11_base["SEA_kJ_kg"], ctrl["SEA_kJ_kg"]] + [float(vdf.loc[k, "SEA_FEA"]) for k in styles]
     cfes = [v11_base["CFE"] * 20, ctrl["CFE"] * 20] + [float(vdf.loc[k, "CFE_FEA"]) * 20 for k in styles]
     xp = np.arange(len(names))
@@ -289,7 +289,7 @@ def main():
 
     vb = [float(sub_b.loc[m, "SEA_kJ_kg"]) for m in mat_order]
     vk = [float(sub_k.loc[m, "SEA_kJ_kg"]) for m in mat_order]
-    b1 = axes[0].bar(x - w / 2, vb, width=w, color="#636363", edgecolor="k", lw=0.45, label="V11 Solid Cyl. (Equal-Mass)")
+    b1 = axes[0].bar(x - w / 2, vb, width=w, color="#636363", edgecolor="k", lw=0.45, label="Solid Cylinder (Equal-Mass)")
     b2 = axes[0].bar(x + w / 2, vk, width=w, color="#1b9e77", edgecolor="k", lw=0.45, label="Hollow Tapered Opt. Knee (Equal-Mass)")
     for b, v in zip(b1, vb):
         axes[0].text(b.get_x() + b.get_width() / 2, v + 0.4, f"{v:.1f}", ha="center", va="bottom", fontsize=7.6)
@@ -311,7 +311,7 @@ def main():
         idx_b.append(float(sub_b.loc[m, "SEA_kJ_kg"]) / mat_idx)
         idx_k.append(float(sub_k.loc[m, "SEA_kJ_kg"]) / mat_idx)
 
-    axes[1].bar(x - w / 2, idx_b, width=w, color="#636363", edgecolor="k", lw=0.45, label="V11 Solid Cyl.")
+    axes[1].bar(x - w / 2, idx_b, width=w, color="#636363", edgecolor="k", lw=0.45, label="Solid Cylinder")
     axes[1].bar(x + w / 2, idx_k, width=w, color="#1b9e77", edgecolor="k", lw=0.45, label="Hollow Tapered Opt. Knee")
     axes[1].axhline(0.568, color="#d62728", ls="--", lw=1.2, label=r"EPP Collapse ($\approx 0.57$)")
     axes[1].set_xticks(x)

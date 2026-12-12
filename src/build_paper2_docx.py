@@ -284,15 +284,15 @@ def build_document():
     p_auth = doc.add_paragraph()
     p_auth.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_auth.paragraph_format.space_after = Pt(3)
-    add_rich_runs(p_auth, "Ali Rezanejad^{a,*}", font_size=11.0, base_bold=True)
+    add_rich_runs(p_auth, "Ali Rezanejad^{1}, Ehsan Pedram^{2,*}", font_size=11.0, base_bold=True)
 
     p_aff = doc.add_paragraph()
     p_aff.alignment = WD_ALIGN_PARAGRAPH.CENTER
     p_aff.paragraph_format.space_after = Pt(10)
     add_rich_runs(
         p_aff,
-        "^{a} Department of Mechanical Engineering, [University Name, City, Country]\n"
-        "* Corresponding author. E-mail: [author@university.edu]",
+        "^{1} Faculty of Mechanical Engineering, Lorestan University, Khorramabad, Lorestan, Iran (email: alirezanejad20@outlook.com)\n"
+        "^{2,*} Department of Mechanical Engineering, School of Engineering, Porto, Portugal (Corresponding author, email: Ehsan.pedram7@yahoo.com)",
         font_size=9.5, base_italic=True,
     )
 
@@ -1108,12 +1108,13 @@ def build_document():
     add_body_p(
         doc,
         "**Ali Rezanejad:** Conceptualization, Methodology, Software, Formal analysis, Investigation, Visualization, "
-        "Writing – original draft, Writing – review & editing."
+        "Writing – original draft, Writing – review & editing. **Ehsan Pedram:** Supervision, Conceptualization, "
+        "Validation, Writing – review & editing."
     )
     add_heading(doc, "Declaration of competing interest", level=1)
     add_body_p(
         doc,
-        "The author declares that there are no known competing financial interests or personal relationships that could "
+        "The authors declare that there are no known competing financial interests or personal relationships that could "
         "have appeared to influence the work reported in this paper."
     )
     add_heading(doc, "Funding", level=1)
