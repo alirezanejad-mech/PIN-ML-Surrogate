@@ -1,0 +1,35 @@
+[
+  {
+    "job_name": "ctrl_solid_ppk_max_sea",
+    "group": "ppk_ctrl",
+    "geometry": "ppk_max_sea",
+    "Db": 11.0661,
+    "alpha": 1.0,
+    "H0": 23.9865,
+    "beta": 1.0,
+    "mass_g": 2.8445,
+    "stroke_mm": 10.7939
+  },
+  {
+    "job_name": "ctrl_solid_ppk_knee",
+    "group": "ppk_ctrl",
+    "geometry": "ppk_knee",
+    "Db": 11.4528,
+    "alpha": 1.0,
+    "H0": 17.6018,
+    "beta": 1.0,
+    "mass_g": 2.2358,
+    "stroke_mm": 7.9208
+  },
+  {
+    "job_name": "ctrl_solid_ppk_max_cfe",
+    "group": "ppk_ctrl",
+    "geometry": "ppk_max_cfe",
+    "Db": 11.6826,
+    "alpha": 1.0,
+    "H0": 16.0,
+    "beta": 1.0,
+    "mass_g": 2.1147,
+    "stroke_mm": 7.2
+  }
+]
