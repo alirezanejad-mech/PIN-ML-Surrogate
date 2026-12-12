@@ -1,0 +1,16 @@
+job_name,group,tilt_deg,friction,elem_type,P_init_kN,P_peak_kN,SEA_kJ_kg,CFE,sway_mm,ALLSD_pct,ALLAE_pct,mode
+rob_Solid_H20_tilt2,tilt,2.0,0.2,C3D8,6.0768,6.0768,16.8752,0.87784,0.1834,0.1201,0.0,Axial_Barreling
+rob_Solid_H20_tilt5,tilt,5.0,0.2,C3D8,6.0698,6.0698,16.8871,0.87949,0.7701,0.2018,0.0,Axial_Barreling
+rob_Solid_H20_mu10,fric,0.0,0.1,C3D8,6.0776,6.0776,16.9869,0.88354,0.6883,0.5847,0.0,Axial_Barreling
+rob_Solid_H20_mu30,fric,0.0,0.3,C3D8,6.0776,6.5896,17.1215,0.82135,0.6943,1.3754,0.0,Axial_Barreling
+rob_Solid_H228_tilt2,tilt,2.0,0.2,C3D8,5.3386,5.8405,17.2554,0.82021,1.346,2.0363,0.0,Axial_Barreling
+rob_Solid_H228_tilt5,tilt,5.0,0.2,C3D8,5.3323,5.427,17.0331,0.87133,1.5136,1.3646,0.0,Axial_Barreling
+rob_Solid_H228_mu10,fric,0.0,0.1,C3D8,5.3392,5.7517,17.3556,0.83772,2.2341,1.9328,0.0,Axial_Barreling
+rob_Solid_H228_mu30,fric,0.0,0.3,C3D8,5.3392,6.11,17.4859,0.79451,2.2364,2.7864,0.0,Axial_Barreling
+rob_Hollow_Taper_tilt2,tilt,2.0,0.2,C3D8,5.0559,5.9554,17.9958,0.83862,0.1418,3.345,0.0,Axial_Barreling
+rob_Hollow_Taper_tilt5,tilt,5.0,0.2,C3D8,5.055,6.2648,18.1861,0.80563,0.4003,4.4371,0.0,Axial_Barreling
+rob_Hollow_Taper_mu10,fric,0.0,0.1,C3D8,5.0562,5.9707,17.983,0.83587,0.0927,3.2921,0.0,Axial_Barreling
+rob_Hollow_Taper_mu30,fric,0.0,0.3,C3D8,5.0562,5.9403,17.9795,0.83999,0.0882,3.2875,0.0,Axial_Barreling
+c3d8r_hollow_thin,c3d8r,0.0,0.2,C3D8R,1.7452,2.601,10.1401,0.75135,0.0774,2.2744,-2.9024,Local_Taper_Collapse
+c3d8r_hollow_taper,c3d8r,0.0,0.2,C3D8R,5.0849,7.2414,17.9829,0.6892,0.1904,4.024,4.2453,Axial_Barreling
+c3d8r_slender_buck,c3d8r,0.0,0.2,C3D8R,2.3944,2.3944,8.3123,0.75359,5.7579,0.5486,-4.3344,Global_Buckling

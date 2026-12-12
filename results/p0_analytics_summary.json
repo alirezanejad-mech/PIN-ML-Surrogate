@@ -1,0 +1,35 @@
+{
+  "SEA_hom_PLA_kJ_kg": 18.5578,
+  "kappa_constraint_mean": 1.1371,
+  "buckling_3var_LOO_acc": 0.9592,
+  "buckling_1var_lambda_eff_star": 12.025,
+  "buckling_1var_LOO_acc": 0.8571,
+  "regime_diagnostics": {
+    "SEA_kJ_kg": {
+      "R2_10fold": 0.793,
+      "MAPE_pct": 3.25,
+      "PI95_cov_pct": 90.8,
+      "by_regime_MAE": {
+        "Axial_Barreling": 0.5019,
+        "Global_Buckling": 0.7232,
+        "Progressive_Hardening": 0.4086
+      }
+    },
+    "CFE": {
+      "R2_10fold": 0.595,
+      "MAPE_pct": 4.29,
+      "PI95_cov_pct": 86.7,
+      "by_regime_MAE": {
+        "Axial_Barreling": 0.0265,
+        "Global_Buckling": 0.0542,
+        "Progressive_Hardening": 0.0254
+      }
+    }
+  },
+  "optimizer_rigor": {
+    "HV_robust_5seed_mean": 0.774,
+    "HV_robust_5seed_std": 0.0215,
+    "HV_deterministic_5seed_mean": 0.8391,
+    "HV_random_search_12k": 0.7681
+  }
+}
