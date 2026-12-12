@@ -1,0 +1,68 @@
+{
+  "n_total": 90,
+  "n_valid": 90,
+  "failure_mode_counts": {
+    "Local_Taper_Collapse": 46,
+    "Axial_Barreling": 23,
+    "Global_Buckling": 21
+  },
+  "best_regressors": {
+    "P_init_kN": "GPR (Kriging)",
+    "EA_J": "GPR (Kriging)",
+    "SEA_kJ_kg": "GPR (Kriging)",
+    "CFE": "GPR (Kriging)"
+  },
+  "shap_mean_abs": {
+    "P_init_kN": {
+      "Db": 0.8195,
+      "alpha": 1.0221,
+      "H0": 0.0662,
+      "beta": 0.4131
+    },
+    "EA_J": {
+      "Db": 12.145,
+      "alpha": 7.0117,
+      "H0": 7.9935,
+      "beta": 5.4136
+    },
+    "SEA_kJ_kg": {
+      "Db": 0.3642,
+      "alpha": 0.4382,
+      "H0": 0.5055,
+      "beta": 0.1599
+    },
+    "CFE": {
+      "Db": 0.009,
+      "alpha": 0.0457,
+      "H0": 0.0164,
+      "beta": 0.006
+    }
+  },
+  "classifier": {
+    "model_name": "Random Forest",
+    "accuracy": 0.9,
+    "f1_macro": 0.8768,
+    "classes": [
+      "Axial_Barreling",
+      "Global_Buckling",
+      "Local_Taper_Collapse"
+    ],
+    "confusion_matrix": [
+      [
+        22,
+        1,
+        0
+      ],
+      [
+        2,
+        14,
+        5
+      ],
+      [
+        0,
+        1,
+        45
+      ]
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+[
+  {
+    "job_name": "eqm_max_sea",
+    "Db": 12.2487,
+    "alpha": 0.8882,
+    "H0": 22.7727,
+    "beta": 0.8083,
+    "volume_mm3": 2306.56,
+    "mass_g": 2.84399,
+    "stroke_mm": 10.2477
+  },
+  {
+    "job_name": "eqm_knee",
+    "Db": 15.6956,
+    "alpha": 0.7877,
+    "H0": 16.0,
+    "beta": 0.4798,
+    "volume_mm3": 1812.397,
+    "mass_g": 2.23469,
+    "stroke_mm": 7.2
+  },
+  {
+    "job_name": "eqm_max_cfe",
+    "Db": 15.7649,
+    "alpha": 0.8402,
+    "H0": 16.0,
+    "beta": 0.4837,
+    "volume_mm3": 1944.09,
+    "mass_g": 2.39706,
+    "stroke_mm": 7.2
+  }
+]

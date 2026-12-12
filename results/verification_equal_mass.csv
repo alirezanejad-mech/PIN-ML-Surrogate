@@ -1,0 +1,4 @@
+Design,Db,alpha,H0,beta,mass_g,SEA_ML,SEA_95CI,SEA_FEA,SEA_err_pct,SEA_in_95CI,CFE_ML,CFE_95CI,CFE_FEA,CFE_err_pct,CFE_in_95CI,Pinit_ML,Pinit_FEA,Pinit_err_pct,Pinit_in_95CI,EA_FEA_J,sway_mm,Mode_FEA
+eqm_max_sea,12.2487,0.8882,22.7727,0.8083,2.844,18.2159,0.97,17.9884,1.26,True,0.83774,0.0808,0.83867,0.11,True,5.0528,5.0562,0.07,True,51.1588,0.0887,Axial_Barreling
+eqm_knee,15.6956,0.7877,16.0,0.4798,2.2347,18.0727,1.654,17.6131,2.61,True,0.86693,0.1115,0.80013,8.35,True,5.3186,5.3012,0.33,True,39.3598,0.0161,Progressive_Hardening
+eqm_max_cfe,15.7649,0.8402,16.0,0.4837,2.3971,17.8847,1.546,17.3077,3.33,True,0.88048,0.1088,0.80326,9.61,True,5.968,5.9747,0.11,True,41.4877,0.0169,Progressive_Hardening

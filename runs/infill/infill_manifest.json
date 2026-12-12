@@ -1,0 +1,82 @@
+[
+  {
+    "job_name": "infill_001",
+    "Db": 10.0391,
+    "alpha": 0.9915,
+    "H0": 37.508,
+    "beta": 0.419,
+    "volume_mm3": 1949.966,
+    "mass_g": 2.40431,
+    "stroke_mm": 16.8786
+  },
+  {
+    "job_name": "infill_002",
+    "Db": 15.9601,
+    "alpha": 0.5102,
+    "H0": 16.5294,
+    "beta": 0.9214,
+    "volume_mm3": 1951.63,
+    "mass_g": 2.40636,
+    "stroke_mm": 7.4383
+  },
+  {
+    "job_name": "infill_003",
+    "Db": 10.1397,
+    "alpha": 0.9983,
+    "H0": 21.8243,
+    "beta": 0.9724,
+    "volume_mm3": 1759.244,
+    "mass_g": 2.16915,
+    "stroke_mm": 9.821
+  },
+  {
+    "job_name": "infill_004",
+    "Db": 10.1844,
+    "alpha": 0.5113,
+    "H0": 17.0639,
+    "beta": 0.3702,
+    "volume_mm3": 495.645,
+    "mass_g": 0.61113,
+    "stroke_mm": 7.6787
+  },
+  {
+    "job_name": "infill_005",
+    "Db": 15.9933,
+    "alpha": 0.5504,
+    "H0": 38.8749,
+    "beta": 0.3582,
+    "volume_mm3": 2837.384,
+    "mass_g": 3.49849,
+    "stroke_mm": 17.4937
+  },
+  {
+    "job_name": "infill_006",
+    "Db": 15.9655,
+    "alpha": 0.9839,
+    "H0": 37.6939,
+    "beta": 0.386,
+    "volume_mm3": 4625.528,
+    "mass_g": 5.70328,
+    "stroke_mm": 16.9623
+  },
+  {
+    "job_name": "infill_007",
+    "Db": 10.7001,
+    "alpha": 0.5086,
+    "H0": 39.9274,
+    "beta": 0.3837,
+    "volume_mm3": 1311.755,
+    "mass_g": 1.61739,
+    "stroke_mm": 17.9673
+  },
+  {
+    "job_name": "infill_008",
+    "Db": 13.459,
+    "alpha": 0.5017,
+    "H0": 39.5833,
+    "beta": 0.9301,
+    "volume_mm3": 3291.416,
+    "mass_g": 4.05832,
+    "stroke_mm": 17.8125
+  }
+]

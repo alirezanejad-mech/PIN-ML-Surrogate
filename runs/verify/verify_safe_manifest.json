@@ -1,0 +1,32 @@
+[
+  {
+    "job_name": "safe_max_sea",
+    "Db": 13.851,
+    "alpha": 0.854,
+    "H0": 27.8069,
+    "beta": 0.7899,
+    "volume_mm3": 3448.721,
+    "mass_g": 4.25227,
+    "stroke_mm": 12.5131
+  },
+  {
+    "job_name": "safe_knee",
+    "Db": 12.3454,
+    "alpha": 0.9562,
+    "H0": 17.3041,
+    "beta": 0.9258,
+    "volume_mm3": 1981.846,
+    "mass_g": 2.44362,
+    "stroke_mm": 7.7868
+  },
+  {
+    "job_name": "safe_max_cfe",
+    "Db": 15.8263,
+    "alpha": 0.9767,
+    "H0": 16.0068,
+    "beta": 0.3502,
+    "volume_mm3": 1777.171,
+    "mass_g": 2.19125,
+    "stroke_mm": 7.2031
+  }
+]

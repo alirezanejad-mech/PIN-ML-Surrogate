@@ -1,0 +1,42 @@
+[
+  {
+    "job_name": "pilot_v11_base",
+    "Db": 12.12,
+    "alpha": 1.0,
+    "H0": 20.0,
+    "beta": 1.0,
+    "volume_mm3": 2307.412,
+    "mass_g": 2.84504,
+    "stroke_mm": 9.0
+  },
+  {
+    "job_name": "pilot_hollow_thin",
+    "Db": 14.0,
+    "alpha": 0.55,
+    "H0": 22.0,
+    "beta": 0.35,
+    "volume_mm3": 1207.696,
+    "mass_g": 1.48909,
+    "stroke_mm": 9.9
+  },
+  {
+    "job_name": "pilot_slender_buck",
+    "Db": 10.0,
+    "alpha": 0.8,
+    "H0": 40.0,
+    "beta": 0.6,
+    "volume_mm3": 2146.336,
+    "mass_g": 2.64643,
+    "stroke_mm": 18.0
+  },
+  {
+    "job_name": "pilot_short_thick",
+    "Db": 16.0,
+    "alpha": 0.7,
+    "H0": 16.0,
+    "beta": 0.9,
+    "volume_mm3": 2324.919,
+    "mass_g": 2.86663,
+    "stroke_mm": 7.2
+  }
+]

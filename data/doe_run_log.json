@@ -1,0 +1,902 @@
+[
+  {
+    "job_name": "doe_003",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 72.45,
+    "returncode": 0,
+    "n_nodes": 2016,
+    "n_elems": 1440,
+    "mass_g": 3.21313
+  },
+  {
+    "job_name": "doe_004",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 144.7,
+    "returncode": 0,
+    "n_nodes": 2688,
+    "n_elems": 1944,
+    "mass_g": 2.22841
+  },
+  {
+    "job_name": "doe_005",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 84.76,
+    "returncode": 0,
+    "n_nodes": 3000,
+    "n_elems": 2304,
+    "mass_g": 5.00349
+  },
+  {
+    "job_name": "doe_006",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 56.51,
+    "returncode": 0,
+    "n_nodes": 2057,
+    "n_elems": 1728,
+    "mass_g": 2.32891
+  },
+  {
+    "job_name": "doe_007",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 50.64,
+    "returncode": 0,
+    "n_nodes": 1824,
+    "n_elems": 1296,
+    "mass_g": 2.06948
+  },
+  {
+    "job_name": "doe_008",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 118.07,
+    "returncode": 0,
+    "n_nodes": 2400,
+    "n_elems": 1728,
+    "mass_g": 2.54535
+  },
+  {
+    "job_name": "doe_001",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 338.03,
+    "returncode": 0,
+    "n_nodes": 3840,
+    "n_elems": 2976,
+    "mass_g": 4.25491
+  },
+  {
+    "job_name": "doe_002",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 370.56,
+    "returncode": 0,
+    "n_nodes": 4320,
+    "n_elems": 3480,
+    "mass_g": 7.6985
+  },
+  {
+    "job_name": "doe_011",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 51.67,
+    "returncode": 0,
+    "n_nodes": 1728,
+    "n_elems": 1224,
+    "mass_g": 1.99696
+  },
+  {
+    "job_name": "doe_010",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 70.53,
+    "returncode": 0,
+    "n_nodes": 2400,
+    "n_elems": 1728,
+    "mass_g": 3.12887
+  },
+  {
+    "job_name": "doe_012",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 67.63,
+    "returncode": 0,
+    "n_nodes": 1944,
+    "n_elems": 1248,
+    "mass_g": 1.99923
+  },
+  {
+    "job_name": "doe_013",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 57.61,
+    "returncode": 0,
+    "n_nodes": 1920,
+    "n_elems": 1368,
+    "mass_g": 2.76981
+  },
+  {
+    "job_name": "doe_016",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 51.2,
+    "returncode": 0,
+    "n_nodes": 1584,
+    "n_elems": 1008,
+    "mass_g": 1.69201
+  },
+  {
+    "job_name": "doe_015",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 80.02,
+    "returncode": 0,
+    "n_nodes": 2760,
+    "n_elems": 2112,
+    "mass_g": 3.03009
+  },
+  {
+    "job_name": "doe_014",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 130.41,
+    "returncode": 0,
+    "n_nodes": 3960,
+    "n_elems": 3072,
+    "mass_g": 5.58349
+  },
+  {
+    "job_name": "doe_018",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.46,
+    "returncode": 0,
+    "n_nodes": 1440,
+    "n_elems": 1008,
+    "mass_g": 2.27004
+  },
+  {
+    "job_name": "doe_017",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 74.38,
+    "returncode": 0,
+    "n_nodes": 2232,
+    "n_elems": 1440,
+    "mass_g": 3.02986
+  },
+  {
+    "job_name": "doe_009",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 373.27,
+    "returncode": 0,
+    "n_nodes": 3630,
+    "n_elems": 3132,
+    "mass_g": 3.28074
+  },
+  {
+    "job_name": "doe_020",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 58.35,
+    "returncode": 0,
+    "n_nodes": 2178,
+    "n_elems": 1836,
+    "mass_g": 4.41674
+  },
+  {
+    "job_name": "doe_021",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 66.77,
+    "returncode": 0,
+    "n_nodes": 2496,
+    "n_elems": 1800,
+    "mass_g": 4.3787
+  },
+  {
+    "job_name": "doe_022",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 66.44,
+    "returncode": 0,
+    "n_nodes": 2520,
+    "n_elems": 1920,
+    "mass_g": 3.20637
+  },
+  {
+    "job_name": "doe_023",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 54.35,
+    "returncode": 0,
+    "n_nodes": 1920,
+    "n_elems": 1368,
+    "mass_g": 2.63028
+  },
+  {
+    "job_name": "doe_025",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 44.63,
+    "returncode": 0,
+    "n_nodes": 1536,
+    "n_elems": 1080,
+    "mass_g": 1.34233
+  },
+  {
+    "job_name": "doe_024",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 52.96,
+    "returncode": 0,
+    "n_nodes": 1656,
+    "n_elems": 1056,
+    "mass_g": 1.53046
+  },
+  {
+    "job_name": "doe_027",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 41.48,
+    "returncode": 0,
+    "n_nodes": 1080,
+    "n_elems": 672,
+    "mass_g": 1.26976
+  },
+  {
+    "job_name": "doe_028",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 55.89,
+    "returncode": 0,
+    "n_nodes": 1824,
+    "n_elems": 1296,
+    "mass_g": 2.05335
+  },
+  {
+    "job_name": "doe_026",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 74.05,
+    "returncode": 0,
+    "n_nodes": 2880,
+    "n_elems": 2208,
+    "mass_g": 3.25947
+  },
+  {
+    "job_name": "doe_030",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 53.42,
+    "returncode": 0,
+    "n_nodes": 1824,
+    "n_elems": 1296,
+    "mass_g": 2.52074
+  },
+  {
+    "job_name": "doe_029",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 72.46,
+    "returncode": 0,
+    "n_nodes": 2592,
+    "n_elems": 1872,
+    "mass_g": 3.74798
+  },
+  {
+    "job_name": "doe_031",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 66.84,
+    "returncode": 0,
+    "n_nodes": 2520,
+    "n_elems": 1920,
+    "mass_g": 4.13987
+  },
+  {
+    "job_name": "doe_019",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 308.42,
+    "returncode": 0,
+    "n_nodes": 4464,
+    "n_elems": 3600,
+    "mass_g": 6.56218
+  },
+  {
+    "job_name": "doe_032",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 44.08,
+    "returncode": 0,
+    "n_nodes": 1632,
+    "n_elems": 1152,
+    "mass_g": 2.0087
+  },
+  {
+    "job_name": "doe_033",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.17,
+    "returncode": 0,
+    "n_nodes": 1224,
+    "n_elems": 768,
+    "mass_g": 1.11362
+  },
+  {
+    "job_name": "doe_034",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 38.29,
+    "returncode": 0,
+    "n_nodes": 1080,
+    "n_elems": 672,
+    "mass_g": 1.31962
+  },
+  {
+    "job_name": "doe_038",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 40.68,
+    "returncode": 0,
+    "n_nodes": 1080,
+    "n_elems": 672,
+    "mass_g": 0.96981
+  },
+  {
+    "job_name": "doe_036",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 69.16,
+    "returncode": 0,
+    "n_nodes": 2592,
+    "n_elems": 1872,
+    "mass_g": 2.56524
+  },
+  {
+    "job_name": "doe_035",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 94.72,
+    "returncode": 0,
+    "n_nodes": 3600,
+    "n_elems": 2784,
+    "mass_g": 5.07794
+  },
+  {
+    "job_name": "doe_039",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 48.07,
+    "returncode": 0,
+    "n_nodes": 1440,
+    "n_elems": 1008,
+    "mass_g": 1.57206
+  },
+  {
+    "job_name": "doe_040",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 51.29,
+    "returncode": 0,
+    "n_nodes": 1920,
+    "n_elems": 1440,
+    "mass_g": 1.83092
+  },
+  {
+    "job_name": "doe_043",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 55.73,
+    "returncode": 0,
+    "n_nodes": 1512,
+    "n_elems": 960,
+    "mass_g": 1.17819
+  },
+  {
+    "job_name": "doe_041",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 108.83,
+    "returncode": 0,
+    "n_nodes": 2232,
+    "n_elems": 1440,
+    "mass_g": 2.09192
+  },
+  {
+    "job_name": "doe_037",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 195.21,
+    "returncode": 0,
+    "n_nodes": 3267,
+    "n_elems": 2808,
+    "mass_g": 3.89046
+  },
+  {
+    "job_name": "doe_044",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 73.88,
+    "returncode": 0,
+    "n_nodes": 2904,
+    "n_elems": 2484,
+    "mass_g": 3.48898
+  },
+  {
+    "job_name": "doe_045",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 69.07,
+    "returncode": 0,
+    "n_nodes": 2880,
+    "n_elems": 2280,
+    "mass_g": 4.76125
+  },
+  {
+    "job_name": "doe_046",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 67.22,
+    "returncode": 0,
+    "n_nodes": 2760,
+    "n_elems": 2112,
+    "mass_g": 3.39455
+  },
+  {
+    "job_name": "doe_047",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 58.16,
+    "returncode": 0,
+    "n_nodes": 2112,
+    "n_elems": 1512,
+    "mass_g": 2.44919
+  },
+  {
+    "job_name": "doe_049",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 68.81,
+    "returncode": 0,
+    "n_nodes": 2160,
+    "n_elems": 1392,
+    "mass_g": 2.74565
+  },
+  {
+    "job_name": "doe_048",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 93.31,
+    "returncode": 0,
+    "n_nodes": 2304,
+    "n_elems": 1656,
+    "mass_g": 2.13772
+  },
+  {
+    "job_name": "doe_050",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.54,
+    "returncode": 0,
+    "n_nodes": 1296,
+    "n_elems": 816,
+    "mass_g": 2.07835
+  },
+  {
+    "job_name": "doe_042",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 272.64,
+    "returncode": 0,
+    "n_nodes": 3072,
+    "n_elems": 2232,
+    "mass_g": 2.3801
+  },
+  {
+    "job_name": "doe_052",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 64.96,
+    "returncode": 0,
+    "n_nodes": 2016,
+    "n_elems": 1296,
+    "mass_g": 3.06157
+  },
+  {
+    "job_name": "doe_054",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 109.68,
+    "returncode": 0,
+    "n_nodes": 2400,
+    "n_elems": 1728,
+    "mass_g": 2.81285
+  },
+  {
+    "job_name": "doe_055",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 102.43,
+    "returncode": 0,
+    "n_nodes": 2304,
+    "n_elems": 1488,
+    "mass_g": 2.89724
+  },
+  {
+    "job_name": "doe_056",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 62.0,
+    "returncode": 0,
+    "n_nodes": 2280,
+    "n_elems": 1728,
+    "mass_g": 3.0279
+  },
+  {
+    "job_name": "doe_058",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 50.08,
+    "returncode": 0,
+    "n_nodes": 1920,
+    "n_elems": 1440,
+    "mass_g": 2.85026
+  },
+  {
+    "job_name": "doe_051",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 288.91,
+    "returncode": 0,
+    "n_nodes": 3267,
+    "n_elems": 2808,
+    "mass_g": 5.46351
+  },
+  {
+    "job_name": "doe_053",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 293.68,
+    "returncode": 0,
+    "n_nodes": 3509,
+    "n_elems": 3024,
+    "mass_g": 3.92048
+  },
+  {
+    "job_name": "doe_057",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 162.48,
+    "returncode": 0,
+    "n_nodes": 2784,
+    "n_elems": 2016,
+    "mass_g": 5.40933
+  },
+  {
+    "job_name": "doe_060",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 61.99,
+    "returncode": 0,
+    "n_nodes": 2448,
+    "n_elems": 1920,
+    "mass_g": 3.47119
+  },
+  {
+    "job_name": "doe_061",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 51.43,
+    "returncode": 0,
+    "n_nodes": 1800,
+    "n_elems": 1344,
+    "mass_g": 2.21062
+  },
+  {
+    "job_name": "doe_062",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 51.42,
+    "returncode": 0,
+    "n_nodes": 1920,
+    "n_elems": 1440,
+    "mass_g": 2.82698
+  },
+  {
+    "job_name": "doe_059",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 142.5,
+    "returncode": 0,
+    "n_nodes": 3072,
+    "n_elems": 2232,
+    "mass_g": 3.79013
+  },
+  {
+    "job_name": "doe_063",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 68.47,
+    "returncode": 0,
+    "n_nodes": 1872,
+    "n_elems": 1200,
+    "mass_g": 1.61156
+  },
+  {
+    "job_name": "doe_064",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 64.77,
+    "returncode": 0,
+    "n_nodes": 2541,
+    "n_elems": 2160,
+    "mass_g": 2.56043
+  },
+  {
+    "job_name": "doe_065",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.41,
+    "returncode": 0,
+    "n_nodes": 1536,
+    "n_elems": 1080,
+    "mass_g": 2.20445
+  },
+  {
+    "job_name": "doe_066",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 93.3,
+    "returncode": 0,
+    "n_nodes": 2688,
+    "n_elems": 1944,
+    "mass_g": 3.39745
+  },
+  {
+    "job_name": "doe_067",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 81.51,
+    "returncode": 0,
+    "n_nodes": 3312,
+    "n_elems": 2640,
+    "mass_g": 3.88989
+  },
+  {
+    "job_name": "doe_068",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 80.73,
+    "returncode": 0,
+    "n_nodes": 2376,
+    "n_elems": 1536,
+    "mass_g": 4.23292
+  },
+  {
+    "job_name": "doe_069",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 75.19,
+    "returncode": 0,
+    "n_nodes": 2662,
+    "n_elems": 2268,
+    "mass_g": 3.71489
+  },
+  {
+    "job_name": "doe_071",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 54.35,
+    "returncode": 0,
+    "n_nodes": 1728,
+    "n_elems": 1104,
+    "mass_g": 3.28543
+  },
+  {
+    "job_name": "doe_073",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 52.07,
+    "returncode": 0,
+    "n_nodes": 1584,
+    "n_elems": 1008,
+    "mass_g": 2.08205
+  },
+  {
+    "job_name": "doe_074",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 43.69,
+    "returncode": 0,
+    "n_nodes": 1296,
+    "n_elems": 816,
+    "mass_g": 2.29007
+  },
+  {
+    "job_name": "doe_072",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 100.49,
+    "returncode": 0,
+    "n_nodes": 2400,
+    "n_elems": 1728,
+    "mass_g": 3.40257
+  },
+  {
+    "job_name": "doe_077",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 52.75,
+    "returncode": 0,
+    "n_nodes": 1920,
+    "n_elems": 1368,
+    "mass_g": 1.48269
+  },
+  {
+    "job_name": "doe_075",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 103.04,
+    "returncode": 0,
+    "n_nodes": 3120,
+    "n_elems": 2400,
+    "mass_g": 3.665
+  },
+  {
+    "job_name": "doe_076",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 92.07,
+    "returncode": 0,
+    "n_nodes": 2160,
+    "n_elems": 1392,
+    "mass_g": 3.52375
+  },
+  {
+    "job_name": "doe_070",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 229.05,
+    "returncode": 0,
+    "n_nodes": 3840,
+    "n_elems": 2976,
+    "mass_g": 5.25893
+  },
+  {
+    "job_name": "doe_078",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 61.57,
+    "returncode": 0,
+    "n_nodes": 1944,
+    "n_elems": 1248,
+    "mass_g": 2.12521
+  },
+  {
+    "job_name": "doe_080",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.6,
+    "returncode": 0,
+    "n_nodes": 1440,
+    "n_elems": 912,
+    "mass_g": 1.84501
+  },
+  {
+    "job_name": "doe_079",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 100.9,
+    "returncode": 0,
+    "n_nodes": 4176,
+    "n_elems": 3360,
+    "mass_g": 4.84368
+  },
+  {
+    "job_name": "doe_083",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 81.0,
+    "returncode": 0,
+    "n_nodes": 3168,
+    "n_elems": 2520,
+    "mass_g": 5.76385
+  },
+  {
+    "job_name": "doe_081",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 98.17,
+    "returncode": 0,
+    "n_nodes": 3360,
+    "n_elems": 2592,
+    "mass_g": 4.91488
+  },
+  {
+    "job_name": "doe_082",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 103.64,
+    "returncode": 0,
+    "n_nodes": 3720,
+    "n_elems": 2880,
+    "mass_g": 6.11
+  },
+  {
+    "job_name": "doe_084",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 60.22,
+    "returncode": 0,
+    "n_nodes": 2208,
+    "n_elems": 1584,
+    "mass_g": 2.90069
+  },
+  {
+    "job_name": "doe_087",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 48.07,
+    "returncode": 0,
+    "n_nodes": 1815,
+    "n_elems": 1512,
+    "mass_g": 3.12319
+  },
+  {
+    "job_name": "doe_088",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.77,
+    "returncode": 0,
+    "n_nodes": 1800,
+    "n_elems": 1344,
+    "mass_g": 1.547
+  },
+  {
+    "job_name": "doe_086",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 77.82,
+    "returncode": 0,
+    "n_nodes": 3146,
+    "n_elems": 2700,
+    "mass_g": 4.38383
+  },
+  {
+    "job_name": "doe_089",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 45.73,
+    "returncode": 0,
+    "n_nodes": 1728,
+    "n_elems": 1224,
+    "mass_g": 1.34886
+  },
+  {
+    "job_name": "doe_090",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 72.09,
+    "returncode": 0,
+    "n_nodes": 2784,
+    "n_elems": 2016,
+    "mass_g": 3.30845
+  },
+  {
+    "job_name": "doe_085",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 242.36,
+    "returncode": 0,
+    "n_nodes": 3600,
+    "n_elems": 2784,
+    "mass_g": 3.97322
+  }
+]

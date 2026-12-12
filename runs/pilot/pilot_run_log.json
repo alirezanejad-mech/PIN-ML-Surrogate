@@ -1,0 +1,42 @@
+[
+  {
+    "job_name": "pilot_hollow_thin",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 61.52,
+    "returncode": 0,
+    "n_nodes": 1368,
+    "n_elems": 864,
+    "mass_g": 1.48909
+  },
+  {
+    "job_name": "pilot_short_thick",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 69.44,
+    "returncode": 0,
+    "n_nodes": 2160,
+    "n_elems": 1680,
+    "mass_g": 2.86663
+  },
+  {
+    "job_name": "pilot_v11_base",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 72.14,
+    "returncode": 0,
+    "n_nodes": 2057,
+    "n_elems": 1728,
+    "mass_g": 2.84504
+  },
+  {
+    "job_name": "pilot_slender_buck",
+    "status": "COMPLETED",
+    "retried": false,
+    "elapsed_s": 112.12,
+    "returncode": 0,
+    "n_nodes": 2376,
+    "n_elems": 1536,
+    "mass_g": 2.64643
+  }
+]

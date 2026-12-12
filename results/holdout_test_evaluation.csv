@@ -1,0 +1,13 @@
+Dataset,Formulation,Target,Test_R2,Test_RMSE,Test_MAPE_pct,PI95_Coverage_pct
+Initial_N90,Direct GPR,P_init_kN,0.9999,0.0138,0.19,90.0
+Initial_N90,Direct GPR,EA_J,0.9936,2.0154,2.75,80.0
+Initial_N90,Direct GPR,SEA_kJ_kg,0.8132,0.5247,2.37,90.0
+Initial_N90,Physics-Informed GPR,SEA_kJ_kg,0.7488,0.6084,2.75,80.0
+Initial_N90,Direct GPR,CFE,0.8393,0.0308,2.97,85.0
+Initial_N90,Physics-Informed GPR,CFE,0.738,0.0393,3.94,100.0
+AL_NoLeak_N98,Direct GPR,P_init_kN,0.9999,0.0135,0.17,90.0
+AL_NoLeak_N98,Direct GPR,EA_J,0.9937,1.9916,2.71,80.0
+AL_NoLeak_N98,Direct GPR,SEA_kJ_kg,0.8334,0.4955,2.54,95.0
+AL_NoLeak_N98,Physics-Informed GPR,SEA_kJ_kg,0.7573,0.598,2.71,80.0
+AL_NoLeak_N98,Direct GPR,CFE,0.7924,0.035,3.15,95.0
+AL_NoLeak_N98,Physics-Informed GPR,CFE,0.7159,0.0409,4.06,100.0
