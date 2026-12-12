@@ -686,9 +686,9 @@ def build_document():
     add_body_p(
         doc,
         "EVOL-weighted equivalent plastic strain (PEEQ) fields and deformed meridian cross-section contours at s = 0.46 "
-        "(Fig. 5 and Fig. 12) directly explain the s* ≈ 0.28 crossover. In the equal-height solid control (Fig. 12, top row), "
+        "(Fig. 5 and Fig. 5b) directly explain the s_{c} ≈ 0.28 crossover. In the equal-height solid control (Fig. 5b, top row), "
         "plasticity localizes into a symmetric mid-height barreling shear band flanked by two large unstrained end dead zones. "
-        "In the hollow tapered pin (Fig. 12, bottom row), the narrower upper wall folds into an axisymmetric plastic hinge "
+        "In the hollow tapered pin (Fig. 5b, bottom row), the narrower upper wall folds into an axisymmetric plastic hinge "
         "at z/H_{0} ∈ [0.55, 0.88] while the inner bore remains open (no self-contact) and the wider base remains upright. "
         "Crucially, Fig. 5c(b) shows that EVOL-weighted mean PEEQ crosses over at the exact same threshold s_{c} ≈ 0.28 "
         "(trailing the solid control for s ≤ 0.15, then overtaking it by +2.1% at s = 0.38, +3.4% at s = 0.46, and +5.5% "
