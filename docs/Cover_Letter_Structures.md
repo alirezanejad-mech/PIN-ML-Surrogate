@@ -1,0 +1,34 @@
+# Cover Letter — Submission to *Structures* (Elsevier)
+
+**Date:** [Insert Submission Date]  
+**To:** The Editor-in-Chief, *Structures*  
+**Subject:** Submission of Original Research Manuscript — *"Constitutive Softening Mechanics, Buckling Stability, and Surrogate-Assisted Design of 3D-Printed Hollow Tapered Polymer Pins"*
+
+Dear Editor-in-Chief,
+
+Please find enclosed our original research manuscript entitled **"Constitutive Softening Mechanics, Buckling Stability, and Surrogate-Assisted Design of 3D-Printed Hollow Tapered Polymer Pins"** by **Ali Rezanejad**, submitted for consideration as a full-length research article in *Structures*.
+
+### Why This Manuscript Fits *Structures*
+
+Recent articles in *Structures* have demonstrated the power of combining finite-element analysis with Gaussian Process Regression (GPR), SHAP/Sobol sensitivity, and NSGA-II multi-objective optimization for crashworthiness, buckling stability, and 3D-printed energy-absorbing structures (e.g., Guo et al., *Structures* 78, 2025; Niu & Yang, *Structures* 80, 2025; Zhang et al., *Structures* 80, 2025; Hao et al., *Structures* 89, 2026; Tamimi et al., *Structures* 85, 2026). Building directly on this body of work, our study addresses an unresolved mechanics question for compact, thick-walled 3D-printed hollow tapered polymer pins ($D/t \in [2.0, 5.7]$, outside the classical thin-walled shell-folding regime): **under what constitutive conditions does hollow tapering actually improve specific energy absorption (SEA) at strict equal mass and equal height, rather than merely reflecting aspect-ratio or mass differences?**
+
+### Key Contributions
+
+1. **Comprehensive 274-Run Multi-Formulation Verification Matrix (266 Converged):** We integrate a reproducible pure-Python hexahedral meshing and headless Abaqus/Standard pipeline (`C3D8`) with 2D axisymmetric (`CAX4`) controls, untied frictional end-contact ($\mu = 0.10\text{–}0.30$), oblique platen tilt ($0^\circ\text{–}5^\circ$), `C3D8R` enhanced-hourglass checks, and `Abaqus/Explicit` quasi-static verification, accompanied by an explicit numerical uncertainty budget.
+2. **Constitutive Softening Crossover & 2D/3D 2×2 Factorials:** Across eight parametric softening levels ($s \in [-0.20, +0.60]$), decoupled 2D `CAX4` models (exact energy closure $0.995\text{–}1.004$) and 3D `C3D8` sweeps uncover a sharp softening crossover ($s_c \approx 0.28$ combined; $s \approx 0.15$ pure taper). Dedicated 2D and 3D $2 \times 2$ equal-mass factorials prove that tapering drives ~95% of the intrinsic 2D SEA recovery (for $s \ge 0.46$) and $13\text{–}15\times$ 3D lateral sway reduction, whereas the internal bore independently cuts cylinder sway $2.2\text{–}4.9\times$ and enables $21\text{–}26\%$ mass savings without raising equal-mass SEA.
+3. **Closed-Form Buckling Law & True $P_{\text{peak}}$-Constrained Robust Design:** We derive an empirical 3-parameter logistic buckling criterion achieving 95.9% leave-one-out accuracy alongside a dimensionless slenderness rule ($\lambda_{\text{eff}} \le 12.02$), benchmark four surrogates with unified GPR Sobol sensitivity, and verify equal-mass $\mu + 2\sigma$ NSGA-II optima enforcing true stroke-peak force ($P_{\text{peak}} \le 6.50\text{ kN}$) against dedicated equal-mass, equal-height solid controls.
+4. **Cross-Material Collapse & Full Reproducibility:** Across six polymer and short-fiber composite grades, elastic–perfectly plastic (EPP) materials collapse onto $\text{SEA}/(\sigma_y/\rho) \approx 0.56\text{–}0.58$ (94–97% of the homogeneous compression reference $0.598\,\sigma_y/\rho$). All meshing scripts, Abaqus input builders, ML/NSGA-II code, and extracted datasets for all 274 runs are openly archived at `https://github.com/alirezanejad-mech/PIN-ML-Surrogate`.
+
+### Declarations
+
+- This manuscript is original, has not been published previously, and is not under consideration for publication elsewhere.
+- The author declares no competing financial interests or personal relationships that could have appeared to influence this work.
+- All data and code supporting the findings are openly available in the linked repository.
+
+Thank you for your time and consideration. We look forward to the reviewers' feedback.
+
+Sincerely,
+
+**Ali Rezanejad**  
+[Department of Mechanical Engineering, University Name, City, Country]  
+E-mail: `[author@university.edu]`

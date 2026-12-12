@@ -369,8 +369,12 @@ def build_document():
         "Surrogate-assisted multi-objective optimization—coupling design of experiments (DoE), Kriging (Gaussian process) "
         "or tree-based metamodels, global sensitivity analysis, and evolutionary algorithms such as NSGA-II—is one widely "
         "adopted paradigm within the broader crashworthiness optimization landscape alongside polynomial response surfaces, "
-        "radial basis functions, neural networks, and particle-swarm or EGO-based optimizers [25–28]. However, examining "
-        "representative surrogate-crashworthiness studies [3,11,25–28] highlights four recurring methodological issues: (i) geometric "
+        "radial basis functions, neural networks, and particle-swarm or EGO-based optimizers [25–28]. Recent studies in "
+        "this domain have demonstrated the effectiveness of Gaussian process regression (GPR) under small-sample "
+        "compression datasets [38], SHAP-interpreted crashworthiness metamodels [39], purely numerical axial/oblique "
+        "buckling optimization via NSGA-II [40], Latin-hypercube Kriging–NSGA-II frameworks [41], and GPR–Sobol "
+        "reliability-based column design [42]. However, examining representative surrogate-crashworthiness studies "
+        "[3,11,25–28,38–42] highlights four recurring methodological issues: (i) geometric "
         "optima are frequently compared against baselines without enforcing strict equal-mass and matched-stroke bounds, "
         "allowing heavier or longer designs to masquerade as geometrically superior; (ii) naive SEA–CFE optimization often "
         "exploits global lateral buckling to flatten the post-peak load curve, producing structurally unstable optima; "
@@ -1143,6 +1147,11 @@ def build_document():
         "[35] Kennedy, M. C., & O'Hagan, A. (2001). Bayesian calibration of computer models. *Journal of the Royal Statistical Society: Series B*, 63(3), 425–464.",
         "[36] Sobol, I. M. (2001). Global sensitivity indices for nonlinear mathematical models and their Monte Carlo estimates. *Mathematics and Computers in Simulation*, 55(1–3), 271–280.",
         "[37] Zitzler, E., & Thiele, L. (1999). Multiobjective evolutionary algorithms: A comparative case study and the strength Pareto approach. *IEEE Transactions on Evolutionary Computation*, 3(4), 257–271.",
+        "[38] Hao, N., Guan, P., Xue, Z., Zhang, X., & Wang, P. (2026). Compressive behavior and GPR-assisted optimization of bio-inspired variable-gradient helicoidal structures. *Structures*, 89, 112187. https://doi.org/10.1016/j.istruc.2026.112187",
+        "[39] Niu, H., & Yang, G. (2025). Machine learning prediction and SHAP interpretation of axial compression performance in multi-cell corrugated tubes. *Structures*, 80, 109967. https://doi.org/10.1016/j.istruc.2025.109967",
+        "[40] Guo, Z., Hu, J., & Kong, Z. (2025). On the crashworthiness of bionic fractal multi-cell tubes under axial and oblique loadings – Numerical study, theoretical predication and Optimization. *Structures*, 78, 109355. https://doi.org/10.1016/j.istruc.2025.109355",
+        "[41] Zhang, Z., Chen, J., Fang, H., He, W., & Zhao, Y. (2025). Crushing behavior and optimization of multi-support reinforced fiber composite cylinders under lateral compression. *Structures*, 80, 109783. https://doi.org/10.1016/j.istruc.2025.109783",
+        "[42] Tamimi, M. F., Soliman, M., Shojaeikhah, S., Abu Qamar, M. I., & Alshannaq, A. A. (2026). Reliability-based design of concrete-filled stainless-steel tubular columns using machine learning. *Structures*, 85, 111193. https://doi.org/10.1016/j.istruc.2026.111193",
     ]
     for r in refs:
         add_reference(doc, r)
