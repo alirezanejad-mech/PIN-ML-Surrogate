@@ -6,7 +6,7 @@
 
 Dear Editor-in-Chief,
 
-Please find enclosed our original research manuscript entitled **"Constitutive Softening Mechanics, Buckling Stability, and Surrogate-Assisted Design of 3D-Printed Hollow Tapered Polymer Pins"** by **Ali Rezanejad**, submitted for consideration as a full-length research article in *Structures*.
+Please find enclosed our original research manuscript entitled **"Constitutive Softening Mechanics, Buckling Stability, and Surrogate-Assisted Design of 3D-Printed Hollow Tapered Polymer Pins"** by **Ali Rezanejad** and **Ehsan Pedram**, submitted for consideration as a full-length research article in *Structures*.
 
 ### Why This Manuscript Fits *Structures*
 
@@ -22,13 +22,18 @@ Recent articles in *Structures* have demonstrated the power of combining finite-
 ### Declarations
 
 - This manuscript is original, has not been published previously, and is not under consideration for publication elsewhere.
-- The author declares no competing financial interests or personal relationships that could have appeared to influence this work.
+- The authors declare no competing financial interests or personal relationships that could have appeared to influence this work.
 - All data and code supporting the findings are openly available in the linked repository.
 
 Thank you for your time and consideration. We look forward to the reviewers' feedback.
 
 Sincerely,
 
+**Ehsan Pedram** (Corresponding author)  
+Department of Mechanical Engineering, School of Engineering, Porto, Portugal  
+E-mail: `Ehsan.pedram7@yahoo.com`
+
+On behalf of co-author:  
 **Ali Rezanejad**  
-[Department of Mechanical Engineering, University Name, City, Country]  
-E-mail: `[author@university.edu]`
+Faculty of Mechanical Engineering, Lorestan University, Khorramabad, Lorestan, Iran  
+E-mail: `alirezanejad20@outlook.com`
