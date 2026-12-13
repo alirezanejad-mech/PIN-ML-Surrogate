@@ -1,4 +1,8 @@
 Campaign_Folder,INP_Decks,Completed_ODBs
+blocking_batch1,23,23
+blocking_batch2,12,12
+campaign_a_softening,18,18
+campaign_cd_robustness,15,15
 doe,90,90
 fea_verification,19,19
 holdout_test,20,20
@@ -6,7 +10,10 @@ infill,8,8
 multimaterial,18,18
 pilot,4,4
 round2_checks,8,8
+round4_closure,23,23
+round5_3d_factorial,4,4
+round6_selfcontact,8,8
 verify,6,6
 verify_al,3,3
 verify_eqm,3,3
-TOTAL,179,179
+TOTAL,282,282

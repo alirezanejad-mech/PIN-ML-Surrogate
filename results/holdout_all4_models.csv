@@ -1,0 +1,17 @@
+Target,Model,Holdout_R2,Holdout_RMSE,Holdout_MAPE_pct
+P_init_kN,GPR (Kriging),0.9999,0.0135,0.17
+P_init_kN,XGBoost,0.9534,0.3829,6.74
+P_init_kN,Random Forest,0.9418,0.428,9.05
+P_init_kN,SVR (RBF),0.999,0.0564,1.63
+EA_J,GPR (Kriging),0.9937,1.9916,2.71
+EA_J,XGBoost,0.9565,5.2528,6.6
+EA_J,Random Forest,0.9091,7.596,10.69
+EA_J,SVR (RBF),0.994,1.9562,3.06
+SEA_kJ_kg,GPR (Kriging),0.8334,0.4955,2.54
+SEA_kJ_kg,XGBoost,0.7504,0.6065,2.71
+SEA_kJ_kg,Random Forest,0.8337,0.4951,2.26
+SEA_kJ_kg,SVR (RBF),0.8137,0.524,2.61
+CFE,GPR (Kriging),0.7924,0.035,3.15
+CFE,XGBoost,0.6958,0.0423,3.96
+CFE,Random Forest,0.7274,0.0401,3.68
+CFE,SVR (RBF),0.7463,0.0387,3.27

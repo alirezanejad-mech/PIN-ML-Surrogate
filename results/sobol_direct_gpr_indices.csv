@@ -1,0 +1,17 @@
+Target,Feature,S1,ST
+P_init_kN,Db,0.3473,0.3901
+P_init_kN,alpha,0.4831,0.5258
+P_init_kN,H0,0.0021,0.0024
+P_init_kN,beta,0.1162,0.1347
+EA_J,Db,0.4184,0.481
+EA_J,alpha,0.154,0.1795
+EA_J,H0,0.2267,0.2754
+EA_J,beta,0.1199,0.1435
+SEA_kJ_kg,Db,0.2007,0.3218
+SEA_kJ_kg,alpha,0.2009,0.2232
+SEA_kJ_kg,H0,0.3734,0.5227
+SEA_kJ_kg,beta,0.0676,0.105
+CFE,Db,0.021,0.1444
+CFE,alpha,0.6727,0.7944
+CFE,H0,0.0852,0.2539
+CFE,beta,0.0522,0.0661
