@@ -95,6 +95,10 @@ def _m_sup(b: str, s: str) -> str:
     return f"<m:sSup><m:e>{b}</m:e><m:sup>{s}</m:sup></m:sSup>"
 
 
+def _m_subsup(b: str, sub: str, sup: str) -> str:
+    return f"<m:sSubSup><m:e>{b}</m:e><m:sub>{sub}</m:sub><m:sup>{sup}</m:sup></m:sSubSup>"
+
+
 def _m_frac(n: str, d: str) -> str:
     return f"<m:f><m:num>{n}</m:num><m:den>{d}</m:den></m:f>"
 
@@ -299,8 +303,8 @@ def build_document():
     # --- Highlights ---
     add_heading(doc, "Highlights", level=1)
     for hl in [
-        "287 Abaqus runs (279 converged) dissect tapered and hollow polymer pin mechanics.",
-        "An empirical PLA buckling classifier achieves 95.9% leave-one-out accuracy.",
+        "287 numerical Abaqus runs (279 converged) dissect hollow tapered pin mechanics.",
+        "An empirical numerical PLA buckling classifier achieves 95.9% LOO accuracy.",
         "2D self-contact CAX4 (closure 0.995–1.004) shows softening sign change 0.15–0.30.",
         "Factorial analyses separate taper-driven SEA gains from bore-driven mass cuts.",
         "Untied friction (+2.2–5.4%) and ±5° tilt (+3.0–6.8%) retain hollow SEA gains.",
@@ -312,15 +316,15 @@ def build_document():
     add_heading(doc, "Abstract", level=1)
     add_body_p(
         doc,
-        "Compact 3D-printed polymer pins serve as modular energy absorbers, yet the constitutive conditions under which "
-        "hollow tapering improves specific energy absorption (SEA) at equal mass and height remain unresolved. Here, 287 "
+        "Post-yield constitutive softening acts as the decisive switch determining whether hollow tapering improves "
+        "specific energy absorption (SEA) in compact 3D-printed polymer pins at equal mass and height. Here, 287 "
         "headless Abaqus 2024 simulations (279 converged across 3D C3D8, 2D axisymmetric CAX4 with/without inner-bore "
         "self-contact, untied frictional contact, and Abaqus/Explicit quasi-static [QS] models) are coupled with Direct "
         "Kriging (GPR), Sobol sensitivity, and mass-capped NSGA-II across D_{b} ∈ [10, 16] mm, α ∈ [0.50, 1.00], "
         "H_{0} ∈ [16, 40] mm, and β ∈ [0.35, 1.00]. An empirical logistic classifier on the PLA design space achieves "
         "95.9% leave-one-out buckling accuracy. Decoupled 2D CAX4 controls (closure 0.995–1.004) and 3D C3D8 sweeps "
         "across softening indices s ∈ [−0.20, +0.60] show that in 2D axisymmetry, hollow-taper SEA difference changes "
-        "sign between s = 0.15 (−1.0%) and 0.30 (+0.3%), whereas 3D C3D8 exhibits no single crossover. Self-contact 3× "
+        "sign between s = 0.15 (−1.0%) and 0.30 (+0.3%), whereas 3D C3D8 shows no single crossover. Self-contact 3× "
         "2D CAX4 confirms open-bore gain prior to contact (+1.33% at s = 0.38, r_{i,min} = 0.34 mm) and preserves +1.96% "
         "(s = 0.46) and +3.87% (s = 0.60) under centerline contact. On baseline PLA, equal-height controls yield +3.3% "
         "(base/fine C3D8), +3.4% (Explicit QS), +2.2–5.4% (untied friction), and +3.0–6.8% (±5° tilt). Factorials show "
@@ -439,7 +443,7 @@ def build_document():
     )
     eq2 = (
         _m_run("EA", False) + _m_run(" = ", False)
-        + _m_sub(_m_sup(_m_run("∫", False), _m_sub(_m_run("u"), _m_run("max", False))), _m_run("0", False))
+        + _m_subsup(_m_run("∫", False), _m_run("0", False), _m_sub(_m_run("u"), _m_run("max", False)))
         + _m_run("F") + _m_delim(_m_run("u")) + _m_run("du,   ", False)
         + _m_run("SEA", False) + _m_run(" = ", False) + _m_frac(_m_run("EA", False), _m_run("m"))
         + _m_run(",   ", False)
@@ -458,7 +462,7 @@ def build_document():
     eq3 = (
         _m_sub(_m_run("SEA", False), _m_run("hom", False)) + _m_run(" = ", False)
         + _m_frac(_m_run("1", False), _m_run("ρ"))
-        + _m_sub(_m_sup(_m_run("∫", False), _m_sub(_m_run("ε"), _m_run("true", False))), _m_run("0", False))
+        + _m_subsup(_m_run("∫", False), _m_run("0", False), _m_sub(_m_run("ε"), _m_run("true", False)))
         + _m_run("σ") + _m_delim(_m_run("ε")) + _m_run("dε,   ", False)
         + _m_run("η") + _m_run(" = ", False)
         + _m_frac(_m_run("SEA", False), _m_sub(_m_run("SEA", False), _m_run("hom", False)))
@@ -534,7 +538,9 @@ def build_document():
         doc,
         "with σ_{y} = 52.0 MPa, ε_{0} = 0.25, and eight dimensionless softening indices s = 1 − σ_{∞}/σ_{y} = −0.20 "
         "(hardening), 0.00 (EPP), +0.15, +0.30, +0.38, +0.46, +0.52, and +0.60 (strong softening; positive s reduces "
-        "asymptotic true flow stress toward (1 − s)σ_{y} as ε_{p} grows). Separate from the primary implicit C3D8 solver above, three auxiliary verification "
+        "asymptotic true flow stress toward (1 − s)σ_{y} as ε_{p} grows). Here, the characteristic decay strain ε_{0} = 0.25 "
+        "is calibrated so that half the asymptotic exponential transition completes near the initial softening segment of "
+        "the baseline PLA card in Table 2 (1 − exp(−0.163/0.25) = 0.48 at ε_{p} = 0.163). Separate from the primary implicit C3D8 solver above, three auxiliary verification "
         "formulations are used strictly for mechanism decoupling and numerical cross-checks: (i) 2D axisymmetric CAX4 "
         "models (4–18 radial × 18–60 axial elements, tied top and encastre bottom, zero lateral sway), evaluated both "
         "without inner-bore contact and with inner-bore self-contact plus an analytical rigid symmetry-axis stopper at "
@@ -543,7 +549,10 @@ def build_document():
         "Coulomb friction μ = 0.10, 0.20, and 0.30 and HARD normal overclosure, with minimal 2-node bottom anti-spin "
         "restraint permitting free radial sliding); and (iii) Abaqus/Explicit quasi-static (QS) cross-check models (C3D8R "
         "with ENHANCED hourglass control, SMOOTH STEP ramp over t = 50 ms, fixed mass scaling dt = 2 × 10^{−6} s, "
-        "ALLKE_{max}/ALLIE ≤ 0.004%, ALLAE/ALLIE = 4.0–6.2%). Table 1 reconciles all 287 Abaqus 2024 runs executed across "
+        "ALLKE_{max}/ALLIE ≤ 0.004%, ALLAE/ALLIE = 4.0–6.2%). Across the FEA dataset, each pin's kinematic crushing "
+        "response is classified purely from deformed-mesh sway and load-history shape into three classes—Global_Buckling "
+        "(large lateral centroid sway), Progressive_Hardening (stable rising end-of-stroke load), or Axial_Barreling "
+        "(stable axisymmetric bulging, with exact thresholds formalized in Section 3). Table 1 reconciles all 287 Abaqus 2024 runs executed across "
         "the study."
     )
 
@@ -1135,7 +1144,9 @@ def build_document():
         "Under untied frictional end contact (μ = 0.20) and ±5° bidirectional oblique tilt, the equal-mass hollow tapered "
         "pin retains +5.4% and +3.0–6.8% SEA over equal-height solid controls. Within six tested polymer/composite grades, "
         "EPP materials collapse onto SEA/(σ_{y}/ρ) ≈ 0.55–0.58—92–97% of the homogeneous reference 0.598 σ_{y}/ρ—confirming "
-        "that in this compact thick-walled pin regime, geometric SEA gains are governed primarily by post-yield strain softening.",
+        "that in this compact thick-walled pin regime, geometric SEA gains are governed primarily by post-yield strain softening. "
+        "Finally, all conclusions rest on isotropic J_{2} continuum plasticity without pressure sensitivity or interlayer fracture, "
+        "requiring future experimental crushing validation on physical FDM pins.",
     ]:
         add_bullet_p(doc, c_item)
 
