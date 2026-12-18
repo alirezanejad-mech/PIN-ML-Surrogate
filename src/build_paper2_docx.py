@@ -356,8 +356,13 @@ def build_document():
         doc,
         "With the maturation of fused deposition modeling (FDM) and polymer additive manufacturing, discrete 3D-printed "
         "polymer and short-fiber composite pins have emerged as lightweight, geometrically tunable sacrificial energy "
-        "absorbers for modular sandwich cores and localized impact attenuators [12–16]. Unlike thin-walled metallic frusta "
-        "(D/t > 20), compact hollow tapered pins are not thin-walled shells: they operate in the moderate-to-thick hollow "
+        "absorbers for modular sandwich cores and localized impact attenuators [12–16]. Recent experimental work by "
+        "Saber et al. [43] on FDM-printed tapered circular PLA+ and PLA-CF tubes (H = 60 mm, D/t = 10–30, mass "
+        "5.1–12.3 g) showed that increasing wall thickness and taper angle suppresses brittle fracture and raises SEA, "
+        "with wall thickness explaining 73.18% of SEA variance; however, because specimen mass varied more than "
+        "twofold across geometries, intrinsic geometric efficiency was not isolated from mass scaling. Unlike "
+        "thin-walled metallic or polymer frusta (D/t ≥ 10–20), compact hollow tapered pins are not thin-walled shells: "
+        "they operate in the moderate-to-thick hollow "
         "regime (D/t ∈ [2.0, 5.7]), where local wall folding is suppressed and energy dissipation is governed instead by "
         "triaxial plastic barreling, progressive cross-sectional engagement, and global elastic–plastic sway buckling "
         "[17,18]. Thus, thin-walled frustum collapse rules cannot be transferred directly to compact pins: as demonstrated "
@@ -377,7 +382,7 @@ def build_document():
         "compression datasets [38], SHAP-interpreted crashworthiness metamodels [39], purely numerical axial/oblique "
         "buckling optimization via NSGA-II [40], Latin-hypercube Kriging–NSGA-II frameworks [41], and GPR–Sobol "
         "reliability-based column design [42]. However, examining representative recent crashworthiness optimization studies "
-        "[3,11,38–42] highlights four recurring methodological issues: (i) geometric "
+        "[3,11,38–43] highlights four recurring methodological issues: (i) geometric "
         "optima are frequently compared against baselines without enforcing strict equal-mass and matched-stroke bounds, "
         "allowing heavier or longer designs to masquerade as geometrically superior; (ii) naive SEA–CFE optimization often "
         "exploits global lateral buckling to flatten the post-peak load curve, producing structurally unstable optima; "
@@ -499,7 +504,9 @@ def build_document():
         "(RP_BOT encastre with U_{1} = U_{2} = U_{3} = UR_{1} = UR_{2} = UR_{3} = 0; RP_TOP compressed by U_{3} = −0.45 H_{0} "
         "with U_{1} = U_{2} = UR_{1} = UR_{2} = UR_{3} = 0), with NODE TO SURFACE lateral contact between exterior pin "
         "surface nodes and both rigid platens (μ = 0.20, HARD overclosure) and first-mode lateral geometric imperfection "
-        "δ_{x}(z) = 0.002 H_{0} sin(πz/H_{0}). All primary nonlinear implicit Static runs (nlgeom = YES, "
+        "δ_{x}(z) = 0.002 H_{0} sin(πz/H_{0}). Employing geometrically nonlinear incremental finite-element analysis with "
+        "J_{2} associated plastic flow theory avoids the classical analytical plastic buckling paradox [44]. All primary "
+        "nonlinear implicit Static runs (nlgeom = YES, "
         "stabilize = 1.5 × 10^{−4}, allsdtol = 0.05) achieved 100% stroke completion with ALLSD/ALLIE < 5.0% (note that "
         "among auxiliary sensitivity tests, only the untied low-friction hollow run at μ = 0.10 reached ALLSD/ALLIE = 5.19%)."
     )
@@ -753,7 +760,9 @@ def build_document():
 
     add_body_p(
         doc,
-        "In physics-based dimensionless terms consistent with inelastic column theory [32], using pin height H_{0}, "
+        "In physics-based dimensionless terms consistent with tangent-modulus inelastic column theory "
+        "(P_{cr} = π^{2} E_{t} I / L_{e}^{2}) [32,44], where rapid loss of tangent stiffness E_{t} under nonlinear "
+        "softening collapses the critical slenderness well below elastic Euler limits, using pin height H_{0}, "
         "base radius R_{b} = D_{b}/2, top radius R_{t} = α R_{b}, mid-height outer radius R_{mid} = (R_{b} + R_{t})/2, "
         "and relative wall thickness β = 1 − R_{i}/R_{o}, the "
         "mid-height radius of gyration r_{g} = (R_{mid}/2)√[1 + (1 − β)^{2}] collapses the stability boundary onto a "
@@ -924,7 +933,11 @@ def build_document():
         "N = 90; unconstrained max-variance active-learning (AL) infill (N = 90 → 98) produced a mixed hold-out effect "
         "(+0.020 SEA R^{2}, −0.047 CFE R^{2}). Regime-stratified 10-fold diagnostics (N = 98) reveal that GPR MAE in "
         "Global buckling (SEA: 0.723 kJ/kg; CFE: 0.054) is roughly double that in Axial barreling (0.502; 0.027) and "
-        "Progressive hardening (0.409; 0.025), reflecting stationary-kernel smoothing across the buckling bifurcation."
+        "Progressive hardening (0.409; 0.025), reflecting stationary-kernel smoothing across the buckling bifurcation. "
+        "Compared with recent FDM tapered-tube studies that fitted second-order polynomial response surfaces to 17–18 "
+        "experimental runs without hold-out validation, equal-mass constraints, or peak-force limits [43], the present "
+        "287-run framework explicitly quantifies out-of-sample Kriging uncertainty and isolates regime-dependent "
+        "prediction error."
     )
 
     # Table 6: Hold-Out Benchmark (all 4 models + constraints + PI)
@@ -1079,7 +1092,11 @@ def build_document():
         "SEA_{hom} = (σ_{y}/ρ) ln[1/(1 − 0.45)] ≈ 0.598 σ_{y}/ρ (Eq. 3): all five EPP materials collapse onto "
         "SEA/(σ_{y}/ρ) ≈ 0.55–0.58—representing 92–97% of 0.598 σ_{y}/ρ—leaving only ~1–2% geometric headroom between solid "
         "and hollow pins, whereas strain-softening neat PLA sits lower (~0.40 → 0.424, where the +5.1% gain from 17.00 to "
-        "17.87 kJ/kg vs. the H_{0} = 20 mm baseline combines aspect-ratio and taper effects, compared to +3.3% at equal height)."
+        "17.87 kJ/kg vs. the H_{0} = 20 mm baseline combines aspect-ratio and taper effects, compared to +3.3% at equal height). "
+        "As an external experimental benchmark, Saber et al. [43] reported SEA = 32.09 ± 0.19 kJ/kg (CFE = 0.745 ± 0.034) "
+        "for their thickest tapered FDM PLA-CF tube (T3A7.5C) and 17.02–21.08 kJ/kg for thicker tapered PLA+ tubes, "
+        "closely aligning in magnitude with our equal-mass PLA/Carbon (31.6 kJ/kg) and neat PLA (17.0–18.8 kJ/kg) FEA "
+        "predictions despite differences in D/t and crush stroke."
     )
     add_figure(
         doc, FIG_DIR / "fig8_multimaterial_synergy.png",
@@ -1237,6 +1254,8 @@ def build_document():
         "[40] Guo, Z., Hu, J., & Kong, Z. (2025). On the crashworthiness of bionic fractal multi-cell tubes under axial and oblique loadings – Numerical study, theoretical predication and Optimization. *Structures*, 78, 109355. https://doi.org/10.1016/j.istruc.2025.109355",
         "[41] Zhang, Z., Chen, J., Fang, H., He, W., & Zhao, Y. (2025). Crushing behavior and optimization of multi-support reinforced fiber composite cylinders under lateral compression. *Structures*, 80, 109783. https://doi.org/10.1016/j.istruc.2025.109783",
         "[42] Tamimi, M. F., Soliman, M., Shojaeikhah, S., Abu Qamar, M. I., & Alshannaq, A. A. (2026). Reliability-based design of concrete-filled stainless-steel tubular columns using machine learning. *Structures*, 85, 111193. https://doi.org/10.1016/j.istruc.2026.111193",
+        "[43] Saber, A., Güler, M. A., Acar, E., ElSayed, O. S., Aldallal, H., Alsadi, A., & Aldousari, Y. (2025). Crash performance of additively manufactured tapered tube crash boxes: Influence of material and geometric parameters. *Designs*, 9(3), 72. https://doi.org/10.3390/designs9030072",
+        "[44] Becque, J. (2016). The application of plastic flow theory to inelastic column buckling. *International Journal of Mechanical Sciences*, 111–112, 116–124. https://doi.org/10.1016/j.ijmecsci.2016.04.005",
     ]
     for r in refs:
         add_reference(doc, r)
